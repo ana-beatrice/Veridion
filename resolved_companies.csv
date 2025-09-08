@@ -1,0 +1,593 @@
+input_row_key,input_company_name,input_main_country_code,input_main_country,input_main_city,veridion_id,company_name,main_country_code,main_country,main_city,website_domain,name_similarity,country_bonus,city_bonus,website_bonus,composite_score,resolution_status,resolution_confidence
+0,24-SEVEN MEDIA NETWORK (PRIVATE) LIMITED,PK,Pakistan,Karachi,26e22210-93e5-11eb-b997-8dd98d09cf25,New Millennium Network,PK,Pakistan,Karachi,mnet.com.pk,0.6667,0.12,0.06,0.0,0.8467,Matched,High
+1,2OPERATE A/S,DK,Denmark,Aalborg,8b99ef83-93e4-11eb-b997-8dd98d09cf25,2operate,DK,Denmark,Aalborg Municipality,2operate.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+2,3 STEP IT A/S,DK,Denmark,Tønder Municipality,45309031-f8ab-11ed-89fe-613148a94f23,3 Step IT A/S.,DK,Denmark,Gladsaxe Municipality,3stepit.dk,1.0,0.12,0.0,0.06,1.0,Matched,High
+3,3 STEP IT AS,NO,Norway,Oslo,ffa215ab-2d41-11ed-beec-abfee3849e16,3Step IT Oy.,FI,Finland,Helsinki,karei.dev,0.9412,0.0,0.0,0.0,0.9412,Matched,High
+4,3 Step IT Sweden AB,SE,Sweden,Linköping,359bd116-93e5-11eb-b5f6-816dd10ac7b0,3Step IT Group,FI,Finland,Helsinki,3stepit.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+5,"3DEGREES GROUP, INC.",US,United States,San Francisco,df61d790-93e4-11eb-aa66-9b8d95e2171b,3Degrees Inc.,US,United States,San Francisco,3degreesinc.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+6,3Step IT Group Oy,FI,Finland,Helsinki,359bd116-93e5-11eb-b5f6-816dd10ac7b0,3Step IT Group,FI,Finland,Helsinki,3stepit.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+7,A.T. KEARNEY AB,SE,Sweden,,94cef5f9-93e4-11eb-8e19-198fb02d6f96,Kearney India,IN,India,Gurgaon,kearney.in,0.7778,0.0,0.0,0.06,0.8378,Matched,High
+8,A. T. KEARNEY PTE. LTD,SG,Singapore,,4f44b02e-17aa-11f0-87dc-2b7a69541cf4,ATKEARNEY,,,,atkearney.top,0.9,0.0,0.0,0.06,0.96,Matched,High
+9,AALBORG CITY,DK,Denmark,Aalborg,1c1a574e-b8f5-11ed-821e-b344f0c3064f,Aalborg Hotel,DK,Denmark,Aalborg,aalborg-airport-hotel-norresundby.booked.net,0.8,0.12,0.06,0.06,1.0,Matched,High
+10,ACCENTURE SERVICES AS,NO,Norway,Bærum,182e8830-1b02-11ec-81d0-432e4ac5b2cc,Accenture Norge,NO,Norway,Oslo,accenture.no,0.6667,0.12,0.0,0.06,0.8467,Matched,High
+11,Accutics ApS,DK,Denmark,Odense,85356d41-f0a3-11ee-94a1-931fad84157d,Accutics,US,United States,New York,accutics.webflow.io,1.0,0.0,0.0,0.06,1.0,Matched,High
+12,ACOME,FR,France,Paris,fed105d4-93e4-11eb-9937-4fab995bf8ff,ACOME Company a Cooperative,FR,France,Paris,acome.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+13,"ACOME XINTAI CABLES CO., LTD.",CN,China,Xintai,1000ca72-f7d7-11ed-bb8f-e9ec1594da2e,Acome Xintai Cables Co. Ltd.,CN,China,Chaoyang,,1.0,0.12,0.0,0.0,1.0,Matched,High
+14,ADAPT A/S,DK,Denmark,Copenhagen,e8772100-93e4-11eb-b5f6-816dd10ac7b0,Adapt Agency,DK,Denmark,Copenhagen,adaptagency.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+15,ADECCO A/S,DK,Denmark,Kongens Lyngby,0f6f7a53-93e5-11eb-8e19-198fb02d6f96,Adecco Fredericia,DK,Denmark,Fredericia Municipality,adecco.dk,0.5926,0.12,0.0,0.06,0.7726,Matched,Medium
+16,ADECCO PERSONNEL PTE LTD,SG,Singapore,,410a4cc3-93e5-11eb-9937-4fab995bf8ff,Adecco Singapore,SG,Singapore,Singapore,adecco.com.sg,1.0,0.12,0.0,0.06,1.0,Matched,High
+17,ADOBE SYSTEMS SOFTWARE IRELAND LIMITED,IE,Ireland,Dublin,3972066a-93e5-11eb-8e19-198fb02d6f96,Adobe,US,United States,San Jose,adobe.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+18,ADVANCED DIGITAL BROADCAST SA,CH,Switzerland,Bellevue,47b15560-93e5-11eb-91fb-73d498260b10,ADB,CH,Switzerland,Pregny-Chambésy,adbglobal.com,1.0,0.12,0.0,0.0,1.0,Matched,High
+19,Advanced Network Solutions Sdn Bhd,MY,Malaysia,Shah Alam,3c9b6969-fdd5-11ef-8bcd-e7d9bf87b1c1,Advanced Network Solutions Sdn. Bhd.,MY,Malaysia,Shah Alam,,1.0,0.12,0.06,0.0,1.0,Matched,High
+20,ADVANSIA AS,NO,Norway,Oslo,fcccd142-93e4-11eb-86dd-ffbd1b53140e,Advansia,MY,Malaysia,Klang,advansia.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+21,AEGER GROUP AS,NO,Norway,Oslo,2d7be421-93e5-11eb-be5a-4f810ab55f2e,Aeger Group,NO,Norway,Oslo,aeger.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+22,AFFIRMED NETWORKS INC,US,United States,Acton,ef392bbd-93e4-11eb-919a-b3f9a5ad205c,Affirmed Networks,US,United States,Acton,affirmednetworks.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+23,Agg Power Technology (Fuzhou) Co Ltd.,CN,China,Fuzhou City,01347127-93e5-11eb-aa66-9b8d95e2171b,AGG power,AE,United Arab Emirates,,aggpower.com,0.88,0.0,0.0,0.06,0.94,Matched,High
+24,AIA Berhad,MY,Malaysia,Kuala Lumpur,25f047fc-93e5-11eb-a736-0f5b20ecb2f1,AIA PRS,MY,Malaysia,Kuala Lumpur,aia-prs.com.my,0.5882,0.12,0.06,0.06,0.8282,Matched,High
+25,AIG EUROPE S.A. NUF,NO,Norway,Oslo,379975dc-93e5-11eb-90d2-e3355a7e800b,AIG Norge,NO,Norway,Oslo,aig.no,0.875,0.12,0.06,0.06,1.0,Matched,High
+26,AKTIESELSKABET RODOVRE CENTRUM,DK,Denmark,Rødovre Municipality,eab4a797-e56c-11ed-86c6-9fd2c95fb352,Aktieselskabet Rødovre Centrum,DK,Denmark,Rødovre Municipality,,0.9667,0.12,0.06,0.0,1.0,Matched,High
+27,ALLEN OVERY SHEARMAN STERLING LLP,GB,United Kingdom,London,19609053-0bbc-11ee-900c-9bee0d280070,A&O Shearman,GB,United Kingdom,London,aoshearman.com,1.0,0.12,0.06,0.0,1.0,Matched,High
+28,ALTAIR GLOBAL RELOCATION SINGAPORE PTE. LTD.,SG,Singapore,Singapore,cfdf1a86-0be7-11ee-b777-4f8aa0e12aee,Altair Global Relocation,,,,ovoaltair.com,0.8276,0.0,0.0,0.06,0.8876,Matched,High
+29,"AMAZON WEB SERVICES, INC.",US,United States,Seattle,c89d4e1b-bfde-11ec-92f4-876998402e2b,Amazon Web Services | API Gateway,US,United States,Seattle,,1.0,0.12,0.06,0.0,1.0,Matched,High
+30,AMAZON WEB SERVICES EMEA SARL,LU,Luxembourg,,d7db1d69-93e4-11eb-90d2-e3355a7e800b,TKBEL,LU,Luxembourg,Ettelbruck,tkbel.fr,0.9825,0.12,0.0,0.0,1.0,Matched,High
+31,"AMAZON WEB SERVICES EMEA SARL, NORWEGIAN BRANCH",NO,Norway,Oslo,4706bd71-93e5-11eb-aa66-9b8d95e2171b,Amazon Web Services EMEA,,,,logitech-events.com,0.6857,0.0,0.0,0.0,0.6857,Matched,Medium
+32,AMDOCS DEVELOPMENT LIMITED,CY,Cyprus,Limassol,bad43cb0-93e4-11eb-91fb-73d498260b10,Amdocs,US,United States,Chesterfield,amdocs.com,0.6857,0.0,0.0,0.06,0.7457,Matched,Medium
+33,"American Express Europe Denmark, filial af American Express Europe S.A., Spanien",DK,Denmark,Copenhagen,00aeed71-93e5-11eb-919a-b3f9a5ad205c,Aisin Europe,BE,Belgium,Braine-l'Alleud,aisin-europe.com,0.3774,0.0,0.0,0.0,0.3774,Unmatched,Low
+34,American Express Europe SA (Norway),NO,Norway,Oslo,d791fd63-e113-11ec-a72c-1538a9321a8e,American Express Company AS,NO,Norway,Oslo,americanexpress.no,0.6957,0.12,0.06,0.06,0.9357,Matched,High
+35,ANALYSYS MASON AS,NO,Norway,Oslo,e97d1f55-93e4-11eb-be3a-7f925cb94351,Analysys Mason,IT,Italy,Milan,analysysmason.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+36,MASON SITE FINDER LIMITED,GB,United Kingdom,Salford,e16f0714-729b-11ec-82c4-1d4ff65030ff,Mason Contract Services,GB,United Kingdom,Grays,masongroup.co.uk,0.7222,0.12,0.0,0.06,0.9022,Matched,High
+37,ANDCO A/S,DK,Denmark,Copenhagen,e85e9664-1cfd-11ed-acc3-eb8431ff4930,ANDCO A/S.,,,,projetoeuropaclubeuropeu.blogspot.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+38,Annalect Denmark A/S,DK,Denmark,Copenhagen,cfc5f77c-ce95-11ed-953a-9d8f156b9731,ANNALECT,DK,Denmark,Copenhagen,annalectnordics.com,0.8889,0.12,0.06,0.06,1.0,Matched,High
+39,Anne Mette Lund,DK,Denmark,Haderslev,02e56300-fff5-11eb-ba37-0759ad39afe6,Anne Lund,DK,Denmark,Aalborg,annelund.dk,0.75,0.12,0.0,0.06,0.93,Matched,High
+40,ANRITSU A/S,DK,Denmark,Copenhagen,be65c7e5-93e4-11eb-97db-273ba5953680,Anritsu,JP,Japan,Atsugi,anritsu.com,0.7826,0.0,0.0,0.06,0.8426,Matched,High
+41,Aon Assessment Denmark A/S,DK,Denmark,Copenhagen,8ebb9a30-f868-11ed-a012-23d8e35cf067,Aon Invest A/S.,DK,Denmark,Aarhus,,0.55,0.12,0.0,0.0,0.67,Matched,Medium
+42,AON NORWAY AS,NO,Norway,Oslo,94b23b7a-a0a5-11ed-9081-2b8f862bccfc,Aon Norway,NO,Norway,Oslo,,1.0,0.12,0.06,0.0,1.0,Matched,High
+43,APPDYNAMICS UK LTD,GB,United Kingdom,London,f7b252d4-fa1c-11ec-83db-47cce081a4ab,AppDynamic,GB,United Kingdom,Feltham,stluciakitefiesta.com,0.88,0.12,0.0,0.0,1.0,Matched,High
+44,APPLE DISTRIBUTION INTERNATIONAL LIMITED,IE,Ireland,,e4744ce0-e02d-11ec-8554-6d1a894ea0c5,Naturliga Bloggen,IE,Ireland,Cork,naturligabloggen.blogspot.com,0.8966,0.12,0.0,0.0,1.0,Matched,High
+45,APPLE DISTRIBUTION INTERNATIONAL LIMITED,IE,Ireland,Cork,0a429d82-bdc3-11ef-8a6d-a948d3a65436,Android CentralAndroid,US,United States,New York,centralandroidinfo.netlify.app,1.0,0.0,0.0,0.0,1.0,Matched,High
+46,Apple Malaysia Sdn. Bhd.,MY,Malaysia,Kuala Lumpur,50c0e708-22bf-11ec-9024-ef7bc13965aa,Apple Malaysia Sdn Bhd.,MY,Malaysia,Kuala Lumpur,,1.0,0.12,0.06,0.0,1.0,Matched,High
+47,Apple South Asia (Thailand) Co Ltd,TH,Thailand,Bangkok,001f3090-93e5-11eb-a33a-a3dfba582839,South East Asia Sails,TH,Thailand,Choeng Thale,southeastasiasails.com,0.6087,0.12,0.0,0.06,0.7887,Matched,Medium
+48,ARELION NORWAY AS,NO,Norway,Oslo,34818680-89c1-11ec-a621-3f13cdb5ccc4,Arelion,SE,Sweden,Farsta,arelion.com,0.7097,0.0,0.0,0.06,0.7697,Matched,Medium
+49,Arelion AB,SE,Sweden,Stockholm,34818680-89c1-11ec-a621-3f13cdb5ccc4,Arelion,SE,Sweden,Farsta,arelion.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+50,ARY COMMUNICATIONS LIMITED,PK,Pakistan,Karachi,bf0ce2f5-046a-11ec-9463-61636738658c,Jeeto Pakistan Helpline,,,,jeetopakistanheadofficehelpline.com,0.9,0.0,0.0,0.0,0.9,Matched,High
+51,"Ascio Technologies, Corp. Danmark - Filial af Ascio Technologies Corp. Canada",DK,Denmark,Gentofte Municipality,c7288490-93e4-11eb-8859-29e7c34dee35,Ascio Technologies,DK,Denmark,Copenhagen,ascio.com,0.45,0.12,0.0,0.06,0.63,Matched,Medium
+52,ASIAINFO DENMARK ApS,DK,Denmark,Copenhagen,835ed977-93e4-11eb-b5f6-816dd10ac7b0,AsiaInfo,CN,China,Nanchang,asiainfo.eu,1.0,0.0,0.0,0.06,1.0,Matched,High
+53,Atea A/S,DK,Denmark,Ballerup,431d0020-93e5-11eb-be5a-4f810ab55f2e,Atea Danmark,DK,Denmark,Ballerup,atea.dk,0.875,0.12,0.06,0.06,1.0,Matched,High
+54,ATEA AS,NO,Norway,Oslo,c9fab753-93e4-11eb-919a-b3f9a5ad205c,Atea Logistics,NO,Norway,Oslo,atea.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+55,Atea Sverige AB,SE,Sweden,Stockholms Kommun,c9fab753-93e4-11eb-919a-b3f9a5ad205c,Atea Logistics,NO,Norway,Oslo,atea.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+56,NP Investment A/S,DK,Denmark,Hillerød,0b8b2e18-18f0-11ef-94c1-65c1f9fff714,Np Finans A/S.,DK,Denmark,Slagelse Municipality,,0.6667,0.12,0.0,0.0,0.7867,Matched,Medium
+57,ATREBO SL,ES,Spain,Guillena,5f774202-8528-11ec-b5ad-0d28dc61df96,Trebolis,ES,Spain,Sevilla,trebolis.com,0.9474,0.12,0.0,0.0,1.0,Matched,High
+58,AV CENTER AALBORG ApS,DK,Denmark,Nørresundby,b011b872-93e4-11eb-b4a6-27899be4e45d,AV CENTER,DK,Denmark,Brøndbyvester,avcenter.dk,1.0,0.12,0.0,0.06,1.0,Matched,High
+59,aviat networks bangladesh ltd.,BD,Bangladesh,,0fc3f2d0-0453-11ed-b02a-97e9d5b4bc17,Aviat Networks,,,,aviatservices.com,0.7179,0.0,0.0,0.06,0.7779,Matched,Medium
+60,Aviat Networks Japan LLC,JP,Japan,,e34c0a10-93e4-11eb-90d2-e3355a7e800b,AVIAT NETWORKS,US,United States,Santa Clara,aviatnetworks.com,0.8235,0.0,0.0,0.06,0.8835,Matched,High
+61,AWAN DISTRIBUTION FZC,AE,United Arab Emirates,Sharjah,90786d2c-93e4-11eb-a33a-a3dfba582839,AWAN DISTRIBUTION,SG,Singapore,Singapore,awandistribution.com,0.8947,0.0,0.0,0.06,0.9547,Matched,High
+62,Axteq ApS,DK,Denmark,Greve Strand,dad830c3-93e4-11eb-9937-4fab995bf8ff,Axteq,US,United States,Beverly Hills,axteq.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+63,Az-Technology Sdn. Bhd.,MY,Malaysia,Petaling Jaya,eea35cb5-1206-11ec-a59d-d5061f333c7e,AZ Technology,MY,Malaysia,Petaling Jaya,az-tech.my,1.0,0.12,0.06,0.0,1.0,Matched,High
+64,BAE SYSTEMS APPLIED INTELLIGENCE (INTERNATIONAL) LIMITED,GB,United Kingdom,Guildford,3ea0da62-8ab7-11ec-ac1c-2de22eb6a532,BAE Systems Applied Intelligence,GB,United Kingdom,Guildford,baesystemsdetica.com,0.8205,0.12,0.06,0.06,1.0,Matched,High
+65,BASICO P/S,DK,Denmark,Gentofte Municipality,9c00c37e-6d04-11ee-b24b-eb147ec3ebc2,Basico P/S.,DK,Denmark,Gentofte Municipality,,1.0,0.12,0.06,0.0,1.0,Matched,High
+66,"BB CONNECT CO.,LTD.",TH,Thailand,,852bf19d-f111-11ee-8019-bfe10eb6e5d0,BBConnect,NG,Nigeria,,bbconnect.com.ng,0.9474,0.0,0.0,0.06,1.0,Matched,High
+67,Bb Technology Co Ltd,TH,Thailand,Bangkok,7d0a47e3-ff7e-11eb-845f-a19096e0da97,MAXITASK,,,,maxitask.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+68,BCD TRAVEL ASIA PACIFIC PTE. LTD.,SG,Singapore,Singapore,ca15f420-7296-11ec-8f96-ed83df234696,Asia Pacific Travel Limited.,HK,Hong Kong,Kowloon,asiapacifictravel.info,1.0,0.0,0.0,0.06,1.0,Matched,High
+69,BCD N.V.,NL,Netherlands,Utrecht,7ea57014-93e4-11eb-8ad6-7326edce8d21,BCD Group,NL,Netherlands,Utrecht,bcdgroup.com,0.7,0.12,0.06,0.06,0.94,Matched,High
+70,BEAT A/S,DK,Denmark,Copenhagen,c62a45a0-6cf1-11ec-bd63-974170f7dbf6,Beat,DK,Denmark,Copenhagen,beat.dk,1.0,0.12,0.06,0.06,1.0,Matched,High
+71,"Beijing Dynamic Power Co., Ltd",CN,China,Fengtai District,d88f72e3-5c67-11ed-baea-7be3329391e4,Beijing Dynamic Power Co. Ltd.,CN,China,Baoding,xaqylm.com,1.0,0.12,0.0,0.0,1.0,Matched,High
+72,BIGID INC.,US,United States,,1cdc1a43-6dce-11ec-a314-7d00415f726f,BigID,US,United States,New York,bigid.me,1.0,0.12,0.0,0.06,1.0,Matched,High
+73,Binkies Holding B.V.,NL,Netherlands,The Hague,8bd572a1-01b3-11ef-a950-57d6400676e3,Binkies,NL,Netherlands,The Hague,binkiesdenhaag.nl,0.6154,0.12,0.06,0.06,0.8554,Matched,High
+74,BLACKWOOD SEVEN A/S,DK,Denmark,Copenhagen,0cb674d5-93e5-11eb-aa66-9b8d95e2171b,Blackwood Seven,DK,Denmark,Copenhagen,blackwoodseven.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+75,Blom Soefeldt - Erhvervspsykologisk radgivning,DK,Denmark,Copenhagen,1f377b2b-0c41-11ec-b09d-95ba7b1bb140,Blom Søefeldt - Erhvervspsykologisk Rådgivning,DK,Denmark,Copenhagen,blomsoefeldt.dk,0.9545,0.12,0.06,0.06,1.0,Matched,High
+76,BOOST AI AS,NO,Norway,Sandnes,2257a6bd-186c-11f0-8dab-c3a820b396d1,Boost-AI,GB,United Kingdom,,burst-ai.co.uk,1.0,0.0,0.0,0.0,1.0,Matched,High
+77,Bording Danmark A/S,DK,Denmark,Glostrup,a80097e2-aeff-11ef-a550-45d601d5781f,Bording Dannmark A/S.,DK,Denmark,Hvidovre Municipality,julemaerkelotteri.dk,0.9744,0.12,0.0,0.0,1.0,Matched,High
+78,Braathens Regional Airways AB,SE,Sweden,Stockholm,6d7bab68-93e4-11eb-b4a6-27899be4e45d,BRA,SE,Sweden,Stockholm,flygbra.se,0.8679,0.12,0.06,0.0,1.0,Matched,High
+79,BRAINCHILD COMMUNICATIONS PAKISTAN (PVT.) LIMITED,PK,Pakistan,,efc08410-93e4-11eb-a746-fdabd18be9c6,Brainchild Communications Pakistan,PK,Pakistan,Karachi Division,brainchild.net,1.0,0.12,0.0,0.06,1.0,Matched,High
+80,Brobizz A/S,DK,Denmark,Copenhagen,f6c033f6-93e4-11eb-8859-29e7c34dee35,Brobizz,DK,Denmark,Copenhagen,brobizz.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+81,BUNDGAARD KOLETEKNIK. VEJLE A/S,DK,Denmark,Vejle,91a6c984-27a7-11ef-ba21-2b94af863263,Bundgaard Køleteknik A/S.,DK,Denmark,Vejle,,0.8519,0.12,0.06,0.0,1.0,Matched,High
+82,Bynder Holding B.V.,NL,Netherlands,Amsterdam,2a0c38dd-93e5-11eb-8474-3bbe2d07207d,Bynder,NL,Netherlands,Amsterdam,bynder.com,0.5,0.12,0.06,0.06,0.74,Matched,Medium
+83,C&W Services (S) Pte. Ltd.,SG,Singapore,Singapore,2d5be122-0a6a-11ec-b841-af64738d2bcd,CW Aero Services,SG,Singapore,Singapore,cwaeroservices.com,0.7333,0.12,0.06,0.06,0.9733,Matched,High
+84,CAMPANA GROUP PTE. LTD.,SG,Singapore,,5c9efc65-9553-11ec-818f-dba69721f775,CAMPANA GROUP INGENIERIAS,CL,Chile,Santiago,campanagroup.cl,1.0,0.0,0.0,0.06,1.0,Matched,High
+85,CBRE AS,NO,Norway,Oslo,9dc12706-93e4-11eb-8e19-198fb02d6f96,CBRE Norway,NO,Norway,Oslo,cbre.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+86,CBRE Teknisk Servicepartner A/S,DK,Denmark,Aalborg,57918a20-a8bb-11ed-9a6b-af642bb25f66,CBRE Teknisk servicepartner,DK,Denmark,Aalborg,cbre-tekniskservicepartner.dk,1.0,0.12,0.06,0.06,1.0,Matched,High
+87,CELLUSYS LIMITED,IE,Ireland,Dublin 1,7def8d9a-93e4-11eb-be3a-7f925cb94351,Cellusys IoT,HR,Croatia,Split,cellusysiot.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+88,CENTERFORENINGEN FISKETORVET SHOPPING CENTER F.M.B.A.,DK,Denmark,,040f7be2-1720-11ee-af46-69bbae7f0607,Centerforeningen Borgergården,DK,Denmark,Holbæk,,0.5679,0.12,0.0,0.0,0.6879,Matched,Medium
+89,CETIN Hungary Zrt.,HU,Hungary,Törökbálint,ffcc1654-120e-11ec-8f83-091abf327b82,CETIN Hungary,HU,Hungary,Törökbálint,cetin.hu,1.0,0.12,0.06,0.06,1.0,Matched,High
+90,CHINA TELECOM GLOBAL LTD,HK,Hong Kong,Hong Kong Island,26c39d80-93e5-11eb-be5a-4f810ab55f2e,China Telecom Global,HK,Hong Kong,Hong Kong Island,chinatelecomglobal.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+91,CHINA UNICOM (SINGAPORE) OPERATIONS PTE. LTD.,SG,Singapore,Singapore,c12f14b6-b6bc-11ef-b7fc-31383e76ec39,China Unicom Singapore Operations Limited,SG,Singapore,Singapore,cuniq.sg,1.0,0.12,0.06,0.0,1.0,Matched,High
+92,CHUBB GLOBAL RISK ADVISORS PTE. LTD.,SG,Singapore,,4db78ad2-c000-11ec-8d01-9b40ae94c55f,Chubb Global Risk Advisors,SG,Singapore,Singapore,cgra.com.sg,1.0,0.12,0.0,0.0,1.0,Matched,High
+93,CIBICOM SERVICES A/S,DK,Denmark,Ballerup,23947da4-93e5-11eb-a33a-a3dfba582839,Cibicom,DK,Denmark,Ballerup,cibicom.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+94,CIENA LIMITED,GB,United Kingdom,London,9cc86f27-93e4-11eb-8e19-198fb02d6f96,Ciena,GB,United Kingdom,London,ciena.in,1.0,0.12,0.06,0.06,1.0,Matched,High
+95,CISCO INTERNATIONAL LIMITED,GB,United Kingdom,Feltham,4e8bfa9e-1afc-11ec-ba40-29b1c5bdeb83,Cisco International Limited,SG,Singapore,Singapore,,1.0,0.0,0.0,0.0,1.0,Matched,High
+96,CISCO NORWAY AS,NO,Norway,Bærum,9efd3f68-c418-11ef-92e8-6df27b7ad8f3,Cisco Systems Norway AS,NO,Norway,Bærum,,0.75,0.12,0.06,0.0,0.93,Matched,High
+97,CITERO AS,NO,Norway,Trondheim,14fe8332-93e5-11eb-8ad6-7326edce8d21,Citero,NO,Norway,Trondheim,citero.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+98,"CLOUDERA, INC.",US,United States,Santa Clara,4ba21781-93e5-11eb-a33a-a3dfba582839,Cloudera,US,United States,Palo Alto,cloudera.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+99,Comba Technologies Sdn. Bhd.,MY,Malaysia,Subang Jaya,00bc7e85-9307-11ec-9f06-a57206a728ac,OM Technologies Sdn.Bhd.,MY,Malaysia,Petaling Jaya,,0.9388,0.12,0.0,0.0,1.0,Matched,High
+100,COMBA TELECOM LIMITED,HK,Hong Kong,Hong Kong Island,0fa7533d-93e5-11eb-b997-8dd98d09cf25,Comba Telecom Inc.,US,United States,Milpitas,combausa.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+101,Comengineering Sdn. Bhd.,MY,Malaysia,Subang Jaya,eb823b24-1e9c-11ee-918e-3b99085851a3,COMENGINEERING SDN BHD.,MY,Malaysia,Subang Jaya,,1.0,0.12,0.06,0.0,1.0,Matched,High
+102,COMMSCOPE SOLUTIONS SINGAPORE PTE. LTD.,SG,Singapore,Singapore,8014aae6-1b04-11ec-a26e-73bd9076b4de,CommScope Solutions S Pte Ltd.,SG,Singapore,,,0.84,0.12,0.0,0.0,0.96,Matched,High
+103,CommScope Technologies AG,CH,Switzerland,Zurich,ff338e8e-b929-11ed-89f1-bd62b3e1c745,Commscope Technologies Ag,CH,Switzerland,Bachenbülach,,1.0,0.12,0.0,0.0,1.0,Matched,High
+104,COMMSCOPE TECHNOLOGIES LLC,US,United States,,7e64da92-e11e-11ec-b909-77b33c15dd42,Commscope Technologies K Ltdtd,KE,Kenya,Nairobi,commscope-ea.com,0.8462,0.0,0.0,0.06,0.9062,Matched,High
+105,COMVIVA TECHNOLOGIES LIMITED,IN,India,Gurugram,8913e0f5-93e4-11eb-91fb-73d498260b10,Comviva Technologies,IN,India,Gurugram,comviva.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+106,CONSCIA DANMARK A/S,DK,Denmark,Glostrup,33c93c45-a7e0-11ef-af89-216a077ca7fb,Conscia Danmark A/S.,DK,Denmark,Ringsted,laugesen.io,1.0,0.12,0.0,0.0,1.0,Matched,High
+107,CONTROL RISKS GROUP LIMITED,GB,United Kingdom,London,39dfe365-93e5-11eb-8e19-198fb02d6f96,Control risks,GB,United Kingdom,London,controlrisks.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+108,CORPORATE COMMUNICATIONS AS,NO,Norway,Oslo,e48e4e11-93e4-11eb-919a-b3f9a5ad205c,Corporate Communications,NO,Norway,Oslo,corporatecommunications.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+109,"COUPA SOFTWARE, INC.",US,United States,San Mateo,1b1559ff-ac7d-11ef-8509-233e3e7f51a1,COUPA EVISA APPLICATION,US,United States,Sheridan,kruto-app.us,1.0,0.12,0.0,0.0,1.0,Matched,High
+110,"COURSERA, INC.",US,United States,Mountain View,4be4c2c9-19ac-11f0-8c60-6f90bb77efef,Coursera,US,United States,Mountain View,malojabrd.top,1.0,0.12,0.06,0.0,1.0,Matched,High
+111,CRAYON A/S,DK,Denmark,Gladsaxe Municipality,b9ebf60e-f3c1-11ed-afbd-cd002aee0352,Crayon A/S.,DK,Denmark,Silkeborg,,1.0,0.12,0.0,0.0,1.0,Matched,High
+112,CRAYON AS,NO,Norway,Oslo,68be1d41-0513-11ec-a70c-db146ac6cf39,CEE CRAYON,NO,Norway,Oslo,cyber-security-forum.com,1.0,0.12,0.06,0.0,1.0,Matched,High
+113,CRAYON PTE. LTD.,SG,Singapore,,c446e865-93e4-11eb-b89f-536884b3e7dd,Crayon Data,SG,Singapore,Singapore,crayondata.com,0.7059,0.12,0.0,0.06,0.8859,Matched,High
+114,"CROWDSTRIKE SERVICES, INC.",US,United States,Sunnyvale,8bd809f4-93e4-11eb-86dd-ffbd1b53140e,CrowdStrike,US,United States,Austin,crowdstrike.com,0.7692,0.12,0.0,0.06,0.9492,Matched,High
+115,Searcher ApS,DK,Denmark,Aarhus Municipality,28925bc5-25ed-11ec-aead-1b6c482c25f5,SEARCHERS INTERNATIONAL,DK,Denmark,Frederiksberg,searchers.dk,0.9412,0.12,0.0,0.06,1.0,Matched,High
+116,"CUSHMAN & WAKEFIELD SERVICES (THAILAND) CO., LTD.",TH,Thailand,,e8e82741-5871-11ec-b633-39790144a985,Cushman & Wakefield Services Thailand Co. Ltd.,TH,Thailand,Ratchathewi,,1.0,0.12,0.0,0.0,1.0,Matched,High
+117,DADES Center Ost ApS,DK,Denmark,Kongens Lyngby,1e999e70-93e5-11eb-91fb-73d498260b10,Dades,DK,Denmark,Kongens Lyngby,dades.dk,0.64,0.12,0.06,0.06,0.88,Matched,High
+118,BONNIER BUSINESS PRESS A/S,DK,Denmark,Copenhagen,d73874c7-93e4-11eb-a736-0f5b20ecb2f1,Bonnier Magazine Data,DK,Denmark,Copenhagen,bm-data.com,0.6275,0.12,0.06,0.0,0.8075,Matched,High
+119,DAILY JURRAT,PK,Pakistan,Civil Lines,a11480ae-2a2a-11ef-917e-edda38f44563,Daily Jurr'at,,,,,0.96,0.0,0.0,0.0,0.96,Matched,High
+120,Dansk Kredit Rad,DK,Denmark,Greve Strand,070edae0-93e5-11eb-b4a6-27899be4e45d,Dansk Kredit Råd,DK,Denmark,Køge,dk-r.dk,0.9375,0.12,0.0,0.0,1.0,Matched,High
+121,DANSK SUNDHEDSSIKRING KOMPLEMENTARSELSKAB ApS,DK,Denmark,Herlev,1f89f1e3-93e5-11eb-b5f6-816dd10ac7b0,Dansk Sundhedssikring,DK,Denmark,Herlev,ds-sundhed.dk,0.7273,0.12,0.06,0.0,0.9073,Matched,High
+122,DANSKE BANK A/S,DK,Denmark,,c6eb5470-93e4-11eb-9937-4fab995bf8ff,Danske Bank,DK,Denmark,Copenhagen,danskebank.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+123,Dantec Nordics ApS,DK,Denmark,Aabenraa Municipality,fdd5fee0-9bc7-11ec-abde-87ab8965fdf7,Dantec Nordics,DK,Denmark,Aabenraa Municipality,dantec-nordics.dk,1.0,0.12,0.06,0.06,1.0,Matched,High
+124,DEAS A/S,DK,Denmark,Frederiksberg Municipality,08e9dc7d-93e5-11eb-919a-b3f9a5ad205c,DEAS Group,DK,Denmark,Frederiksberg,deas.dk,1.0,0.12,0.0,0.06,1.0,Matched,High
+125,DEKO-STYLE V/ANJA GRONNE,DK,Denmark,Aarhus Municipality,2840eeb8-93e5-11eb-8859-29e7c34dee35,Deko Style,DK,Denmark,Aarhus Municipality,dekostyle.dk,0.5882,0.12,0.06,0.06,0.8282,Matched,High
+126,DELFI TECHNOLOGIES A/S,DK,Denmark,Køge,8647efa3-93e4-11eb-90d2-e3355a7e800b,Delfi Technologies,DK,Denmark,Køge,delfi.com,0.9,0.12,0.06,0.06,1.0,Matched,High
+127,DELL AS,NO,Norway,Oslo,beddde1c-93e4-11eb-8859-29e7c34dee35,Dell,NO,Norway,Oslo,dell.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+128,Dell Corporation (Thailand) Co Ltd,TH,Thailand,Yan Nawa District,1fe10718-f025-11ee-9eb6-8ba0a080e844,Dellstore Thailand,TH,Thailand,Khan Na Yao,dellstorethailand.com,0.8387,0.12,0.0,0.06,1.0,Matched,High
+129,DELL PRODUCTS,IE,Ireland,,db126bb1-6d0e-11ec-bd4d-65aaf75c66b8,DELL Repairs,IE,Ireland,Dublin 7,dellrepairs.ie,0.64,0.12,0.0,0.06,0.82,Matched,High
+130,DELOITTE ADVOKATFIRMA AS,NO,Norway,Oslo,b656cae1-93e4-11eb-8ad6-7326edce8d21,Deloitte Corporate Finance Norway,NO,Norway,Oslo,deloittecf.no,0.6383,0.12,0.06,0.06,0.8783,Matched,High
+131,DELOITTE AS,NO,Norway,Oslo,046e3bba-5ede-11ef-8a7e-dd59898cc383,Deloitte Bulgaria,BG,Bulgaria,Sofia,,1.0,0.0,0.0,0.0,1.0,Matched,High
+132,Deloitte Consulting (Sea) Sdn. Bhd.,MY,Malaysia,Kuala Lumpur,4d8576a2-14c1-11ee-98f2-2b13cee7793d,Deloitte Consulting Malaysia Sdn Bhd.,MY,Malaysia,Kuala Lumpur,,0.8955,0.12,0.06,0.0,1.0,Matched,High
+133,DELOITTE STATSAUTORISERET REVISIONSPARTNERSELSKAB,DK,Denmark,,b14fddd0-93e4-11eb-b89f-536884b3e7dd,Revisto Statsautoriseret Revisionspartnerselskab,DK,Denmark,Horsens,revisto.dk,0.8866,0.12,0.0,0.0,1.0,Matched,High
+134,"DELTA EJENDOM, AALBORG A/S",DK,Denmark,Aalborg Municipality,a48c5963-93e4-11eb-86dd-ffbd1b53140e,Delta Data,DK,Denmark,Sæby,deltadata.dk,0.6667,0.12,0.0,0.06,0.8467,Matched,High
+135,ELTEK AS,NO,Norway,Drammen,169a31db-93e5-11eb-919a-b3f9a5ad205c,Eltek,NO,Norway,Drammen,eltek.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+136,DELTA ELECTRONICS INT'L (SINGAPORE) PTE. LTD.,SG,Singapore,Singapore,70923a3d-93e4-11eb-a33a-a3dfba582839,Delta Electronics,SG,Singapore,Singapore,delta-singapore.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+137,DHL EXPRESS (SINGAPORE) PTE. LTD.,SG,Singapore,Singapore,8a43b7b9-8ab5-11ec-a3f9-e9923ce0ea68,DHL Express Singapore,SG,Singapore,,dhlexpress.com.sg,1.0,0.12,0.0,0.06,1.0,Matched,High
+138,DIAL ZERO (PRIVATE) LIMITED,PK,Pakistan,Orangi,9d28dea3-93e4-11eb-86dd-ffbd1b53140e,DIAL ZERO,PK,Pakistan,Karachi Division,dialzero.pk,0.6923,0.12,0.0,0.06,0.8723,Matched,High
+139,Nets Denmark A/S,DK,Denmark,Ballerup,6946aea3-729b-11ec-8db1-2f5eab60f279,John Nurminens Stiftelse,FI,Finland,Helsinki,oursea.fi,1.0,0.0,0.0,0.0,1.0,Matched,High
+140,DIGI TELECOMMUNICATIONS SDN BHD,MY,Malaysia,,16a58291-0b44-11ec-9473-e1d6c5b5ebaf,DLA Technology,MY,Malaysia,Shah Alam,dlatech.com.my,0.9836,0.12,0.0,0.0,1.0,Matched,High
+141,Digi Telecommunications Sdn. Bhd.,MY,Malaysia,Petaling Jaya,c2b35013-93e4-11eb-b997-8dd98d09cf25,DiGi Telecommunications,MY,Malaysia,Petaling Jaya,celcomdigi.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+142,DK HOSTMASTER A/S,DK,Denmark,Aalborg Municipality,0f30fe9d-1114-11ec-baf7-7d3c206bcfd6,The Hostmaster,GR,Greece,Athens,thehostmaster.gr,0.75,0.0,0.0,0.06,0.81,Matched,High
+143,DNA OYJ,FI,Finland,,880cd138-93e4-11eb-9937-4fab995bf8ff,DNA,FI,Finland,Helsinki,dna.fi,1.0,0.12,0.0,0.06,1.0,Matched,High
+144,DNB Bank Karl Johan,NO,Norway,Oslo,6c480d67-93e4-11eb-97db-273ba5953680,DNB,NO,Norway,Oslo,dnb.no,0.7097,0.12,0.06,0.06,0.9497,Matched,High
+145,"DET NORSKE VERITAS, BUSINESS ASSURANCE, DANMARK A/S",DK,Denmark,Gentofte Municipality,8bcafce7-fd80-11ec-b001-69323b7ad0d1,Dansk System Assurance A/S.,DK,Denmark,Frederiksberg,dsa-forsikringsmaeglere.dk,0.5067,0.12,0.0,0.0,0.6267,Matched,Medium
+146,Dtac Trinet Co Ltd,TH,Thailand,Bangkok,5ed6dfd6-205c-11ee-8d01-ef4abbbd90e4,Dtac-trinet,TH,Thailand,Saraphi District,,1.0,0.12,0.0,0.0,1.0,Matched,High
+147,DUBEX A/S,DK,Denmark,Gladsaxe Municipality,18777d50-93e5-11eb-be3a-7f925cb94351,Dubex,DK,Denmark,Gladsaxe Municipality,dubex.dk,1.0,0.12,0.06,0.06,1.0,Matched,High
+148,DXC TECHNOLOGY NORGE AS,NO,Norway,Bergen,d3ccacb0-a3ce-11ed-b93a-8509659c73d1,DXC Technology Norge AS,NO,Norway,Oslo,,1.0,0.12,0.0,0.0,1.0,Matched,High
+149,DXC Technology Sverige AB,SE,Sweden,Solna,f19d20b5-250a-11ec-b70f-ed0ff919fa1a,DXC Technology Sverige AB.,SE,Sweden,Gothenburg,,1.0,0.12,0.0,0.0,1.0,Matched,High
+150,Dynamic-Telecommunication Sdn. Bhd.,MY,Malaysia,Ulu Tiram,6fef3cc3-499f-11ee-955d-cffc14e1ac7f,Dynamic-Telecommunication Sdn Bhd.,MY,Malaysia,Johor Bahru,dynagroup.my,1.0,0.12,0.0,0.0,1.0,Matched,High
+151,EASTCOMPEACE (SINGAPORE) PTE. LTD.,SG,Singapore,Singapore,6cc2cc31-a630-11ed-9a26-bbb8582c677b,Eastcompeace Singapore Pte Ltd.,SG,Singapore,Singapore,,1.0,0.12,0.06,0.0,1.0,Matched,High
+152,EASTCOMPEACE SMART CARD (BANGLADESH) LIMITED,BD,Bangladesh,,203f5ad6-b918-11ed-bc6c-cde58c4dffa0,Eastcompeace Smart Card Bangladesh Limited.,BD,Bangladesh,Dhaka,,1.0,0.12,0.0,0.0,1.0,Matched,High
+153,"Eastcompeace Technology Co.,Ltd",CN,China,Zhuhai,d3e5dfe4-123f-11ec-b7b8-257f68cd18d4,Eastcompeace,CN,China,Zhuhai,eastcompeace.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+154,Ecapacity A/S,DK,Denmark,Copenhagen,2a2e9a98-1200-11ec-b96f-e38fcfed8310,eCapacity,DK,Denmark,Copenhagen,ecapacity.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+155,ECI Media Management AB,SE,Sweden,Stockholm,2b50edd1-93e5-11eb-a746-fdabd18be9c6,ECI Media Management,SE,Sweden,Stockholm,ecimediamanagement.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+156,ECI MEDIA MANAGEMENT AB,SE,Sweden,,2b50edd1-93e5-11eb-a746-fdabd18be9c6,ECI Media Management,SE,Sweden,Stockholm,ecimediamanagement.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+157,Edotco Group Sdn. Bhd.,MY,Malaysia,Kuala Lumpur,c01a55bf-93e4-11eb-9937-4fab995bf8ff,EDOTCO Group,MY,Malaysia,Shah Alam,,1.0,0.12,0.0,0.0,1.0,Matched,High
+158,EDOTCO TOWERS PAKISTAN (PRIVATE) LIMITED,PK,Pakistan,,00585f10-03dd-11ec-88c1-8d1ee037d45b,Aquamatch,PK,Pakistan,Lahore,aquamatch.pk,0.6786,0.12,0.0,0.0,0.7986,Matched,Medium
+159,Egencia Denmark A/S,DK,Denmark,Elsinore,386ddce7-93e5-11eb-b4a6-27899be4e45d,Egencia,DK,Denmark,Odense,egencia.dk,1.0,0.12,0.0,0.06,1.0,Matched,High
+160,EGENCIA LLC,US,United States,,3198bf61-93e5-11eb-8e19-198fb02d6f96,Egencia,ES,Spain,Seville,egencia.com.hk,1.0,0.0,0.0,0.06,1.0,Matched,High
+161,EGENCIA NORWAY AS,NO,Norway,Oslo,06e4ced6-ff7f-11eb-84ab-359586b9329a,Egencia,NO,Norway,Gjøvik,egencia.no,0.8148,0.12,0.0,0.06,0.9948,Matched,High
+162,Egencia Sweden AB,SE,Sweden,Stockholm,49c538c1-0505-11ec-8ca3-7ba9e5b40c47,Egencia Switzerland,GB,United Kingdom,London,egencia.ch,0.7273,0.0,0.0,0.06,0.7873,Matched,Medium
+163,Egeneration Limited,BD,Bangladesh,Dhaka,c3be3d54-b6b6-11ef-b840-cd317407a6a9,eGeneration Limited,,,,coronavirus.pages.dev,1.0,0.0,0.0,0.0,1.0,Matched,High
+164,ELGIGANTEN GROSSIST A/S,DK,Denmark,Glostrup,6cc5eff0-93e4-11eb-8ad6-7326edce8d21,Elgiganten,DK,Denmark,Copenhagen,elgiganten.dk,0.7568,0.12,0.0,0.06,0.9368,Matched,High
+165,ELTEL NETWORKS CONNECT A/S,DK,Denmark,Herlev,f2d78814-93e4-11eb-8859-29e7c34dee35,Eltel Networks,DK,Denmark,Herlev,eltelgroup.com,0.7,0.12,0.06,0.06,0.94,Matched,High
+166,Energy Cool ApS,DK,Denmark,Fredericia Municipality,ab422f07-93e4-11eb-86dd-ffbd1b53140e,Energy Cool,DK,Denmark,Fredericia Municipality,energy-cool.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+167,ENETEK POWER SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA,PL,Poland,Dobra,0a8c7fb4-1403-11ec-9819-3df44af6372a,Spółka OLOGROUP Spółka z ograniczoną odpowiedzialnością,PL,Poland,Kielce,ologroup.pl,0.7103,0.12,0.0,0.0,0.8303,Matched,High
+168,ENERGI HOBRO TELE A/S,DK,Denmark,Silkeborg,048d6286-247d-11ed-94bd-fb4903e54c24,Energimidt,DK,Denmark,Silkeborg,energimidt.dk,0.6667,0.12,0.06,0.06,0.9067,Matched,High
+169,Enreach Campaigns A/S,DK,Denmark,Gladsaxe Municipality,cca5a50b-a725-11ef-992e-0bf06164345a,Enreach Campaigns,US,United States,Los Angeles,enreachcampaigns.com,0.8947,0.0,0.0,0.06,0.9547,Matched,High
+170,Ericsson (Malaysia) Sdn. Bhd.,MY,Malaysia,Petaling Jaya,869f6933-e6fe-11ee-a4cc-db6ddf3d40c6,SwedCham,MY,Malaysia,Kuala Lumpur,swedcham.my,1.0,0.12,0.0,0.0,1.0,Matched,High
+171,Ericsson (Thailand) Limited,TH,Thailand,Chatuchak,d2916f52-250a-11ec-8093-db09f614eb78,Ericsson Thailand Ltd.,TH,Thailand,Chatuchak,,1.0,0.12,0.06,0.0,1.0,Matched,High
+172,ERICSSON AB,SE,Sweden,,334cae31-0bcc-11ec-a040-cbff7458f722,Ericsson Väst Seniorförening,SE,Sweden,,ericssonvastsen.se,1.0,0.12,0.0,0.06,1.0,Matched,High
+173,ERICSSON AS,NO,Norway,Bærum,ff083300-a7b5-11ed-bec3-afeedabcf530,Ericsson AS,NO,Norway,Oslo,epignosis.no,1.0,0.12,0.0,0.0,1.0,Matched,High
+174,ERICSSON DANMARK A/S,DK,Denmark,Copenhagen,36729930-2d35-11ed-98d8-c5babc9e48bf,Ericsson,DK,Denmark,Taastrup,,0.5714,0.12,0.0,0.0,0.6914,Matched,Medium
+175,ERNST & YOUNG LLP,SG,Singapore,Singapore,01a05990-08db-11ee-a82b-313aff40d3b6,ERNST & YOUNG CC,GB,United Kingdom,London,ernstandyoung.play-cricket.com,0.8276,0.0,0.0,0.06,0.8876,Matched,High
+176,EY Godkendt Revisionspartnerselskab,DK,Denmark,Frederiksberg Municipality,1cccf4c6-93e5-11eb-8ad6-7326edce8d21,JH Revision,DK,Denmark,Taastrup,svendaagejensen.dk,0.9552,0.12,0.0,0.0,1.0,Matched,High
+177,ERP DENMARK ApS,DK,Denmark,Nyborg,33a00afc-f81d-11ed-8ed0-97e170af3960,Batteriindsamling ERP Denmark ApS.,DK,Denmark,Nyborg,erp-recycling.dk,0.55,0.12,0.06,0.06,0.79,Matched,Medium
+178,Estel Technologies Private Limited,IN,India,Gurugram District,e87217f9-93e4-11eb-8ad6-7326edce8d21,Estel Technologies,IN,India,Gurugram,esteltelecom.com,0.9167,0.12,0.0,0.06,1.0,Matched,High
+179,EUTELSAT S.A.,FR,France,Paris,328c2081-25e7-11ec-a051-939956ac8241,Eutelsat Asia,FR,France,Paris,,0.88,0.12,0.06,0.0,1.0,Matched,High
+180,Ework Group AB (Publ),SE,Sweden,Stockholm,8674cc02-93e4-11eb-be5a-4f810ab55f2e,Ework Group,SE,Sweden,Stockholm,eworkgroup.com,0.8148,0.12,0.06,0.06,1.0,Matched,High
+181,EWORK NORDIC ApS,DK,Denmark,Copenhagen,04032183-93e5-11eb-b5f6-816dd10ac7b0,BioSite,DK,Denmark,Copenhagen,biosite.dk,0.4615,0.12,0.06,0.0,0.6415,Matched,Medium
+182,EWORK GROUP NORWAY AS,NO,Norway,Oslo,ef614d16-93e4-11eb-aa66-9b8d95e2171b,Universal Music,NO,Norway,Oslo,universalmusic.no,0.6522,0.12,0.06,0.0,0.8322,Matched,High
+183,EXFO Ltd.,FI,Finland,Oulu,3cac22c6-93e5-11eb-9937-4fab995bf8ff,EXFO,CA,Canada,Quebec,exfo.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+184,EXIDE TECHNOLOGIES AS,NO,Norway,Ullensaker,05b1db20-ecf8-11ed-9571-bbffc6be0d3d,Exide,RU,Russia,Moscow,exide.com.ru,1.0,0.0,0.0,0.06,1.0,Matched,High
+185,EXPRESS PUBLICATIONS (PVT.) LIMITED,PK,Pakistan,,14903104-93e5-11eb-90d2-e3355a7e800b,Al Huda Publications,PK,Pakistan,Islamabad,alhudapublications.org,0.7083,0.12,0.0,0.06,0.8883,Matched,High
+186,Extenda Retail AS Avd Oslo,NO,Norway,Tønsberg,cbcfc573-93e4-11eb-919a-b3f9a5ad205c,ExtendaGO,NO,Norway,Tønsberg,extendago.com,0.7568,0.12,0.06,0.06,0.9968,Matched,High
+187,F5 NETWORKS LIMITED,GB,United Kingdom,Chertsey,7657825a-70c8-11ed-b7c2-39c75d5cc1e9,F5 Networks Limited,IE,Ireland,Cork,vtsupplyffl.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+188,FACEBOOK IRELAND LIMITED,IE,Ireland,Dublin,6de3c7f3-0472-11ec-8154-fd26fdffca6b,Facebook Training Ireland,IE,Ireland,,facebooktraining.ie,0.7805,0.12,0.0,0.06,0.9605,Matched,High
+189,Falck Danmark A/S,DK,Denmark,Copenhagen,bdc409a2-93e4-11eb-be3a-7f925cb94351,Falck Danmark,DK,Denmark,Aarhus,falck.dk,0.8667,0.12,0.0,0.06,1.0,Matched,High
+190,Fastbridge Malaysia Sdn Bhd,MY,Malaysia,Petaling Jaya,4bd4a421-725b-11ec-a37c-11c248193b5d,Mall of Malaysia,MY,Malaysia,Petaling Jaya,mallofmalaysia.com.my,0.7059,0.12,0.06,0.06,0.9459,Matched,High
+191,Favro Holding AB,SE,Sweden,Uppsala,ff5c55c1-93e4-11eb-aa66-9b8d95e2171b,Favro,SE,Sweden,Uppsala,favro.com,0.5556,0.12,0.06,0.06,0.7956,Matched,Medium
+192,Fiberail Sdn. Bhd.,MY,Malaysia,Kuala Lumpur,cfbf9d41-93e4-11eb-a736-0f5b20ecb2f1,Fiberail,MY,Malaysia,Cyberjaya,fiberail.com.my,1.0,0.12,0.0,0.06,1.0,Matched,High
+193,Fibrecomm Network (M) Sdn. Bhd.,MY,Malaysia,Kuala Lumpur,aade3d11-93e4-11eb-919a-b3f9a5ad205c,FIBRECOMM,MY,Malaysia,Kuala Lumpur,fibrecomm.net.my,1.0,0.12,0.06,0.06,1.0,Matched,High
+194,DANSK HALON TEKNIK ApS,DK,Denmark,Hillerød,149e2513-aac5-11ef-8555-0dd834e09bbc,Dansk Iso Teknik,DK,Denmark,Ballerup,isoteknik.dk,0.8235,0.12,0.0,0.0,0.9435,Matched,High
+195,FORM DANMARK ApS,DK,Denmark,Odder Municipality,44240fe3-93e5-11eb-919a-b3f9a5ad205c,Form Danmark,DK,Denmark,Odder,formdanmark.dk,1.0,0.12,0.0,0.06,1.0,Matched,High
+196,SYKES ENTERPRISES NORWAY AS,NO,Norway,Bergen,05a1f7e2-1b05-11ec-adb0-cd37d3ec1182,Sykes Enterprises Inc.,US,United States,Chesterfield,,0.8293,0.0,0.0,0.0,0.8293,Matched,High
+197,GARTNER ADVISORY (SINGAPORE) PTE LTD,SG,Singapore,Singapore,5b67817a-1b01-11ec-adc9-5d86e79c45f3,Gartner Advisory S Pte Ltd.,SG,Singapore,Singapore,,0.8182,0.12,0.06,0.0,0.9982,Matched,High
+198,GARTNER NORGE AS,NO,Norway,Oslo,21d91ebf-1b00-11ec-a8e8-f10d0988514b,Gartner Norge,NO,Norway,Oslo,,1.0,0.12,0.06,0.0,1.0,Matched,High
+199,GBT TRAVEL SERVICES UK LIMITED,GB,United Kingdom,London,21086c90-333b-11ec-b6e9-1b9061b936a6,Complete Travel,NG,Nigeria,Ikeja,gbtnigeria.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+200,Genex Infosys Limited,BD,Bangladesh,Dhaka,a8f02d47-13df-11ec-bba6-9bea3d51f286,Genx Infosys SDN BHD.,MY,Malaysia,Cyberjaya,genex.com.my,1.0,0.0,0.0,0.06,1.0,Matched,High
+201,GEO ENTERTAINMENT TELEVISION (PVT.) LIMITED,PK,Pakistan,,13daeace-93e5-11eb-b4a6-27899be4e45d,E! Online,US,United States,Los Angeles,eonline.com,0.8966,0.0,0.0,0.0,0.8966,Matched,High
+202,GINTEL AS,NO,Norway,Trondheim,32db951c-12d8-11ec-957a-8777f2a2c870,Gintel,RU,Russia,,gintel.ru,1.0,0.0,0.0,0.06,1.0,Matched,High
+203,GLOBALCONNECT A/S,DK,Denmark,Høje-Taastrup Municipality,d9a64075-93e4-11eb-9937-4fab995bf8ff,GlobalConnect,DK,Denmark,Copenhagen,globalconnect.dk,1.0,0.12,0.0,0.06,1.0,Matched,High
+204,Glory Fashions Ltd.,BD,Bangladesh,Dhaka,fe92eb43-93e4-11eb-9937-4fab995bf8ff,Glory Fashions,BD,Bangladesh,Dhaka,gloryfashions.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+205,Goecker Service A/S,DK,Denmark,Copenhagen,eb6bf704-93e4-11eb-97db-273ba5953680,Goecker since 1862,DK,Denmark,Copenhagen,goecker.dk,0.7333,0.12,0.06,0.06,0.9733,Matched,High
+206,GOGIFT.COM A/S,DK,Denmark,,b8ca3bec-93e4-11eb-9937-4fab995bf8ff,GoGift,DK,Denmark,Copenhagen,gogift.com,0.8333,0.12,0.0,0.06,1.0,Matched,High
+207,Google Asia Pacific Pte. Ltd.,SG,Singapore,Singapore,44b52c5e-93e5-11eb-a33a-a3dfba582839,The Ecovillage at Currumbin,AU,Australia,Gold Coast City,villagehub.com.au,1.0,0.0,0.0,0.0,1.0,Matched,High
+208,Google Cloud EMEA Limited,IE,Ireland,,ea1ef585-0db2-11ec-a7f3-33eabf6446aa,ISP Cloud Services Inc.,US,United States,Miami,escadmin.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+209,GOOGLE COMMERCE LIMITED,IE,Ireland,,de83cd28-efc4-11ee-814c-732e64a2c8d3,TOTP Authenticator,IN,India,Saraswati Vihar Tehsil,authtwofa.cc,1.0,0.0,0.0,0.0,1.0,Matched,High
+210,GOOGLE IRELAND LIMITED,IE,Ireland,Dublin 4,c9226d45-aa22-11ed-bb93-cd216f6acc3c,Anbieter Google Ireland,IE,Ireland,Dublin 4,diessen-mitte.com,0.7568,0.12,0.06,0.0,0.9368,Matched,High
+211,GRAMEENPHONE LTD,BD,Bangladesh,,0e257043-dc98-11ef-b8b0-a1dc081da81f,Grameenphone Centre,BD,Bangladesh,Dhaka,,0.7742,0.12,0.0,0.0,0.8942,Matched,High
+212,Grassfish Denmark ApS,DK,Denmark,Aarhus Municipality,03ae71d3-93e5-11eb-aa66-9b8d95e2171b,playscapes Denmark,DK,Denmark,Aarhus,playscapes.dk,0.6286,0.12,0.0,0.0,0.7486,Matched,Medium
+213,Green Packet Berhad,MY,Malaysia,Petaling Jaya,8f4956d2-8532-11ec-bedf-6b4991910e00,Green Packet Academy,MY,Malaysia,Petaling Jaya,greenpacketacademy.com,0.7692,0.12,0.06,0.06,1.0,Matched,High
+214,GreenMind A/S,DK,Denmark,Gladsaxe Municipality,7f603490-93e4-11eb-86dd-ffbd1b53140e,GreenMind Aalborg,DK,Denmark,Aarhus,greenmind.dk,1.0,0.12,0.0,0.06,1.0,Matched,High
+215,grey advertising ( bangladesh) ltd.,BD,Bangladesh,,fd557720-5982-11ec-a195-fb7c9849e658,Backpage PR,BD,Bangladesh,Dhaka,backpagepr.com,1.0,0.12,0.0,0.0,1.0,Matched,High
+216,GSM ASSOCIATION,GB,United Kingdom,London,c305199a-93e4-11eb-8474-3bbe2d07207d,GSMA,CH,Switzerland,Zurich,gsma.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+217,"HARBIN COSLIGHT NEW ENERGY CO., LTD.",CN,China,Harbin,4214b8bf-1d88-11ef-a07a-c90c75a354c8,Harbin Xinju New Energy Co. Ltd.,CN,China,Harbin,,0.7755,0.12,0.06,0.0,0.9555,Matched,High
+218,HE SIKRING A/S,DK,Denmark,Furesø Municipality,a40484c0-0ae9-11ec-8b96-2f712d78ea00,Sikring Vest A/S.,DK,Denmark,,sikringvest-as.dk,0.7333,0.12,0.0,0.06,0.9133,Matched,High
+219,HELP Forsakring filial,SE,Sweden,,8dbea451-93e4-11eb-a33a-a3dfba582839,HELP Försäkring,SE,Sweden,Stockholm,helpforsakring.se,0.7692,0.12,0.0,0.06,0.9492,Matched,High
+220,HELP FORSIKRING AS,NO,Norway,Oslo,bb79f296-93e4-11eb-86dd-ffbd1b53140e,HELP Forsikring,DK,Denmark,Copenhagen,helpforsikring.dk,1.0,0.0,0.0,0.06,1.0,Matched,High
+221,"HELP FORSIKRING,FILIAL AF HELP FORSIKRING AS, NORGE",DK,Denmark,Copenhagen,bb79f296-93e4-11eb-86dd-ffbd1b53140e,HELP Forsikring,DK,Denmark,Copenhagen,helpforsikring.dk,0.5714,0.12,0.06,0.06,0.8114,Matched,High
+222,HERM. RASMUSSEN A/S,DK,Denmark,Silkeborg Municipality,8de2ce1b-93e4-11eb-a33a-a3dfba582839,Herm,DK,Denmark,Silkeborg,herm.dk,1.0,0.12,0.0,0.06,1.0,Matched,High
+223,HEST AGENTUR AS,NO,Norway,Oslo,19b24740-93e5-11eb-aa66-9b8d95e2171b,HEST Agentur,NO,Norway,Oslo,hestagentur.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+224,HETEK A/S,DK,Denmark,Vejle,6cf9d142-93e4-11eb-8859-29e7c34dee35,HETEK,DK,Denmark,Vejle,hetek.dk,1.0,0.12,0.06,0.06,1.0,Matched,High
+225,Hewlett-Packard (M) Sdn Bhd,MY,Malaysia,,50812e6c-287f-11ee-a1a1-25b0e3a879fc,Hewlett Packard Sales m Sdn. Bhd.,MY,Malaysia,Bayan Lepas,,0.8929,0.12,0.0,0.0,1.0,Matched,High
+226,Hewlett-Packard (Thailand) Ltd.,TH,Thailand,Bangkok,b4aa7732-5f7b-11ed-9ad1-5ba8e7935b78,Thailand Insurance Symposium 2022,TH,Thailand,Bangkok,tis2022.com,1.0,0.12,0.06,0.0,1.0,Matched,High
+227,HEWLETT-PACKARD ApS,DK,Denmark,Lillerød,571d319b-1e68-11ee-8977-f9df9a4bf47f,Hewlett-Packard ApS.,DK,Denmark,Aarhus,,1.0,0.12,0.0,0.0,1.0,Matched,High
+228,HEWLETT-PACKARD NORGE AS,NO,Norway,Bærum,00bb2912-918f-11ed-b02c-eb054ee9ca4a,Linestore,NO,Norway,Bærum,linestore.no,0.3333,0.12,0.06,0.0,0.5133,Unmatched,Low
+229,"Hewlett Packard Singapore (Sales) Pte., Ltd.",SG,Singapore,Singapore,d67791b4-f464-11ec-bad2-d706a0f5bd0f,David Soe,,,,davidsoe.com,0.8929,0.0,0.0,0.0,0.8929,Matched,High
+230,HEWLETT-PACKARD SVERIGE AB,SE,Sweden,,4676a351-f930-11ed-b4e8-cf8e051b3eab,Hewlett-Packard Sverige AB.,SE,Sweden,Malmo,,1.0,0.12,0.0,0.0,1.0,Matched,High
+231,"HIGH TOUCH, INC.",US,United States,Los Angeles,793e4ef1-0a2f-11ec-b812-9b4eceb9b5f7,High touch Inc.,JP,Japan,Yokohama,hightouch.vc,1.0,0.0,0.0,0.06,1.0,Matched,High
+232,HOLDSPORT.DK ApS,DK,Denmark,Aarhus,acbf3216-93e4-11eb-a746-fdabd18be9c6,Holdsport,DK,Denmark,Aarhus,holdsport.dk,0.8571,0.12,0.06,0.06,1.0,Matched,High
+233,HOPPECKE BATTERIEN GMBH & CO. KG,DE,Germany,,4d284b47-0afe-11ec-b45f-7fdf93e89edf,Hoppecke,DE,Germany,Brilon,hoppecke-history.de,0.9231,0.12,0.0,0.06,1.0,Matched,High
+234,HP INC (THAILAND) COMPANY LIMITED,TH,Thailand,Bang Rak District,2a330750-2155-11ef-bd4e-6b9db4992f2e,HP Thailand,TH,Thailand,,,1.0,0.12,0.0,0.0,1.0,Matched,High
+235,HP INC DANMARK ApS,DK,Denmark,Lillerød,e861f812-cf3e-11ed-a9e6-41f52173ea03,HP Inc Denmark ApS.,DK,Denmark,Lillerød,,0.9,0.12,0.06,0.0,1.0,Matched,High
+236,HP NORGE AS,NO,Norway,Bærum,6fb6df80-918f-11ed-9198-5108792e5842,HP Norge,NO,Norway,Bærum,hp-norge.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+237,Hp Pps Sales Sdn. Bhd.,MY,Malaysia,Kuala Lumpur,d5c3fb2e-a8c9-11ef-9c3c-1f32e3c7982a,HP PPS Sales Sdn Bhd.,MY,Malaysia,Kuala Lumpur,hp-aipcvideocontest.com,1.0,0.12,0.06,0.0,1.0,Matched,High
+238,HP PPS SINGAPORE (SALES) PTE. LTD.,SG,Singapore,Bukit Merah,28cb5283-f474-11ec-9207-43fec1f49158,GG Playfest,SG,Singapore,Singapore,ggplayfest.com,1.0,0.12,0.0,0.0,1.0,Matched,High
+239,HUAWEI INTERNATIONAL PTE. LTD.,SG,Singapore,,81727301-2350-11ec-be87-a3acfe0d4893,Huawei Enterprise,SG,Singapore,,,1.0,0.12,0.0,0.0,1.0,Matched,High
+240,Huawei Technologies (Bangladesh) Limited.,BD,Bangladesh,,b51941d7-93e4-11eb-a746-fdabd18be9c6,Shahidul Islam Sarker,BD,Bangladesh,Dhaka,shahidulsarker.com,1.0,0.12,0.0,0.0,1.0,Matched,High
+241,HUAWEI TECHNOLOGIES (DENMARK) ApS,DK,Denmark,Copenhagen,3821892f-0c58-11ec-a1e5-5b23ac48a38b,Xplora Technologies Denmark,DK,Denmark,Copenhagen,xplora.dk,0.8148,0.12,0.06,0.0,0.9948,Matched,High
+242,Huawei Technologies (Malaysia) Sdn. Bhd.,MY,Malaysia,Kuala Lumpur,3e229adb-f5be-11ed-9659-9b00f4ea9e93,Huawei Technologies Malaysia Sdn Bhd TRX,MY,Malaysia,Kuala Lumpur,,0.9474,0.12,0.06,0.0,1.0,Matched,High
+243,"HUAWEI TECHNOLOGIES (THAILAND) CO., LTD.",TH,Thailand,Bangkok,98a3b367-2d1d-11ed-bff5-21b6c2658068,Huawei Technologies Thailand Co Ltd.,TH,Thailand,,transformex.org,1.0,0.12,0.0,0.0,1.0,Matched,High
+244,HUAWEI TECHNOLOGIES NORWAY AS,NO,Norway,Bærum,fea798e2-1afc-11ec-9308-05476ec24aab,Huawei Technologies Norway AS,NO,Norway,Bærum,,1.0,0.12,0.06,0.0,1.0,Matched,High
+245,HUAWEI TECHNOLOGIES PAKISTAN (PRIVATE) LIMITED,PK,Pakistan,Islamabad,4bd95951-e516-11ed-ae31-691dccb8b954,Huawei Technologies Pakistan,PK,Pakistan,Lahore,,0.875,0.12,0.0,0.0,0.995,Matched,High
+246,Huawei Technologies Sweden AB,SE,Sweden,,d15378e1-04d0-11ec-a6a3-7d13d87fe979,Future of Wireless,SE,Sweden,Stockholms Kommun,futureofwireless.eu,1.0,0.12,0.0,0.0,1.0,Matched,High
+247,HUBER+SUHNER A/S,DK,Denmark,Furesø Municipality,7d5aecb0-1b05-11ec-88d5-df9161de908b,Huber Suhner A/S.,DK,Denmark,Værløse,,1.0,0.12,0.0,0.0,1.0,Matched,High
+248,Huber+Suhner AG,CH,Switzerland,Herisau,0ac24602-93e5-11eb-8474-3bbe2d07207d,HUBER SUHNER Sales Partners,CH,Switzerland,Herisau,hubersuhner.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+249,HUBER+SUHNER ELECTRONICS PRIVATE LIMITED,IN,India,New Delhi,0ac24602-93e5-11eb-8474-3bbe2d07207d,HUBER SUHNER Sales Partners,CH,Switzerland,Herisau,hubersuhner.com,0.7119,0.0,0.0,0.06,0.7719,Matched,Medium
+250,Hum Network Limited,PK,Pakistan,Saddar Town,395074a2-93e5-11eb-a746-fdabd18be9c6,Hum Network,PK,Pakistan,Karachi Division,humnetwork.tv,1.0,0.12,0.0,0.06,1.0,Matched,High
+251,Human Edge Management AG,CH,Switzerland,Basel,14161f0e-93e5-11eb-97db-273ba5953680,Human Edge,CH,Switzerland,Basel,human-edge.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+252,Hydro Energi AS,NO,Norway,Oslo,f035adb0-d13e-11ec-a4fa-c3f40e4b757a,Hydro Rein,NO,Norway,Oslo,hydrorein.com,0.7273,0.12,0.06,0.06,0.9673,Matched,High
+253,IBM DANMARK A/S,DK,Denmark,,0131b200-93e5-11eb-a736-0f5b20ecb2f1,SJEC,DK,Denmark,Jyllinge,sjecdanmark.dk,0.7742,0.12,0.0,0.06,0.9542,Matched,High
+254,Idemia France SAS,FR,France,,33e93227-8a9a-11ec-8f0a-eb02b2415b08,IDEMIA France SAS.,FR,France,Courbevoie,bioscrypt.com,1.0,0.12,0.0,0.0,1.0,Matched,High
+255,OBERTHUR TECHNOLOGIES NORWAY AS,NO,Norway,Stavanger,03831c14-93e5-11eb-a33a-a3dfba582839,Oberthur Technologies,FR,France,Paris,oberthur.com,0.8571,0.0,0.0,0.06,0.9171,Matched,High
+256,"IKANO BANK, FILIAL AF IKANO BANK AB (PUBL), SVERIGE",DK,Denmark,Glostrup,16d6c5a0-93e5-11eb-90d2-e3355a7e800b,Ikano Bank,DK,Denmark,Glostrup,ikanobank.dk,0.4516,0.12,0.06,0.06,0.6916,Matched,Medium
+257,Imi Mobile Vas Limited,BD,Bangladesh,,25bf4898-a69a-11ec-9108-57519746fb39,IMI Mobile VAS Ltd FZE,GB,United Kingdom,London,,0.875,0.0,0.0,0.0,0.875,Matched,High
+258,IMIMOBILE EUROPE LIMITED,GB,United Kingdom,London,25bf4898-a69a-11ec-9108-57519746fb39,IMI Mobile VAS Ltd FZE,GB,United Kingdom,London,,1.0,0.12,0.06,0.0,1.0,Matched,High
+259,INDEPENDENT MEDIA CORPORATION (PRIVATE) LIMITED.,PK,Pakistan,Karachi,c2a15e50-d5c4-11ee-b607-b56d5b475a9b,Independent Pak Media,PK,Pakistan,Gojra,,0.7391,0.12,0.0,0.0,0.8591,Matched,High
+260,INFINERA CORPORATION,US,United States,San Jose,3eb2bbab-17c0-11f0-af94-ddfd1c46b53d,INFINERA CORP,US,United States,San Jose,infinerac.xyz,1.0,0.12,0.06,0.06,1.0,Matched,High
+261,INFOMEDIA A/S,DK,Denmark,Copenhagen,fceed830-93e4-11eb-8ad6-7326edce8d21,Infomedia,SE,Sweden,Stockholm,infomedia.se,1.0,0.0,0.0,0.06,1.0,Matched,High
+262,INFOSYS LIMITED,IN,India,Bengaluru,dcc5e190-22df-11ec-817c-6169a8cec47d,Infosys Limited,IN,India,Bengaluru,,1.0,0.12,0.06,0.0,1.0,Matched,High
+263,Ingram Micro Mobility Sweden AB,SE,Sweden,,23bb110e-49a8-11ef-b831-79711486170a,INGRAM MICRO NORDIC LOGISTICS AB.,SE,Sweden,Borås,,0.6667,0.12,0.0,0.0,0.7867,Matched,Medium
+264,inlumi ApS,DK,Denmark,Ballerup Municipality,9fdc17ce-93e4-11eb-8ad6-7326edce8d21,inlumi OY.,SE,Sweden,Stockholm,inlumi.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+265,INSIDER SECURITY PTE. LTD.,SG,Singapore,Singapore,b99023f2-93e4-11eb-a33a-a3dfba582839,InsiderSecurity,SG,Singapore,,insidersecurity.co,1.0,0.12,0.0,0.06,1.0,Matched,High
+266,INTEGRITY RISK INTERNATIONAL LLC,US,United States,Reston,99015501-93e4-11eb-b4a6-27899be4e45d,Integrity Risk International,US,United States,Reston,integrityriskintl.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+267,Intouch Insight Inc.,CA,Canada,Ottawa,e18a529e-c953-11ec-9dcb-d78f7d7b3075,Intouch Insight,US,United States,Atlanta,intouchshoppers.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+268,Intrum Debt Finance AG,CH,Switzerland,Zoug,7316a898-0329-11ec-b8c3-3bf8fc59b722,Abc Kids Store,CH,Switzerland,Buchs (ZH),abc-kidsstore.ch,0.5882,0.12,0.0,0.0,0.7082,Matched,Medium
+269,ADVIS A/S,DK,Denmark,Copenhagen,3c29f631-0c51-11ec-a966-a7729a63d3f1,Advisas GmbH,DE,Germany,Hanover,advisas.de,0.875,0.0,0.0,0.06,0.935,Matched,High
+270,IPG MEDIABRANDS (SINGAPORE) PTE. LTD.,SG,Singapore,,9b3460e0-4e9a-11ef-9005-197c1f23de9c,IPG Mediabrands APAC,SG,Singapore,Singapore,,0.8,0.12,0.0,0.0,0.92,Matched,High
+271,Ipsos Sdn. Bhd.,MY,Malaysia,,dff13de7-1afd-11ec-a31a-a7a88bbb321b,Ipsos Sdn Bhd.,MY,Malaysia,Kuala Lumpur,,1.0,0.12,0.0,0.0,1.0,Matched,High
+272,ISS Facility Services A/S,DK,Denmark,Gladsaxe Municipality,52dd79a7-64a6-11ee-8ba4-c1d00e9cebfd,ISS Facility Services Ltd.,DK,Denmark,Gladsaxe Municipality,frontend-issworld-demo.vercel.app,0.913,0.12,0.06,0.06,1.0,Matched,High
+273,ISS FACILITY SERVICES AB,SE,Sweden,,44c706f1-24fe-11ec-ad6a-91b64789543a,ISS Faciliy Services AB.,SE,Sweden,Arvika,,0.9756,0.12,0.0,0.0,1.0,Matched,High
+274,ISS FACILITY SERVICES AS,NO,Norway,Oslo,b6933ece-a507-11ec-aceb-79f5b854cd8b,ISS Facility Services Norge,NO,Norway,Oslo,,0.875,0.12,0.06,0.0,1.0,Matched,High
+275,ISS GLOBAL A/S,DK,Denmark,Gladsaxe Municipality,c2b80b00-93e4-11eb-a33a-a3dfba582839,ISS,DK,Denmark,Søborg,issworld.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+276,ITECTRA A/S,DK,Denmark,Aalborg Municipality,6d50f1e1-93e4-11eb-b4a6-27899be4e45d,Itectra,DK,Denmark,Aalborg,itectra.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+277,JACK OF DIGITAL (PRIVATE) LIMITED,PK,Pakistan,Saddar Town,aceeb54f-027f-11ec-adbd-5ff720d6d289,Jack of Digital,PK,Pakistan,Saddar Town,jackofdigital.com,0.9048,0.12,0.06,0.06,1.0,Matched,High
+278,AEON DANMARK A/S,DK,Denmark,Vejle,3b4ba864-93e5-11eb-b5f6-816dd10ac7b0,Jansson El,DK,Denmark,Vejle,jansson.dk,0.6667,0.12,0.06,0.0,0.8467,Matched,High
+279,Jastel Network Co Ltd,TH,Thailand,Pak Kret City Municipality,7f176bc0-93e4-11eb-a746-fdabd18be9c6,Jastel,TH,Thailand,Nonthaburi City Municipality,jastel.co.th,1.0,0.12,0.0,0.06,1.0,Matched,High
+280,JLL Corporate Solutions AB,SE,Sweden,,117f0e3f-9c88-11ef-8bab-03376d671938,JLL CORPORATE SOLUTIONS AB.,SE,Sweden,Stockholm,,1.0,0.12,0.0,0.0,1.0,Matched,High
+281,JOB-INDEX A/S,DK,Denmark,Copenhagen,059cad4c-93e5-11eb-a33a-a3dfba582839,Jobindex,DK,Denmark,Frederiksberg,jobindex.dk,0.96,0.12,0.0,0.06,1.0,Matched,High
+282,JOBSTREET.COM PTE LTD,SG,Singapore,Singapore,821f5497-93e4-11eb-a736-0f5b20ecb2f1,JobStreet,MY,Malaysia,,jobstreet.com,0.8182,0.0,0.0,0.06,0.8782,Matched,High
+283,JOHNSON CONTROLS DENMARK APS,DK,Denmark,Aarhus,b9a72e67-93e4-11eb-8474-3bbe2d07207d,Sabroe,DK,Denmark,Aarhus Municipality,sabroe.com,1.0,0.12,0.0,0.0,1.0,Matched,High
+284,JONES LANG LASALLE PROPERTY CONSULTANTS PTE LTD,SG,Singapore,,a0c7c82f-a62d-11ed-b2cd-53de41d2c5f2,Jones Lang Lasalle Property Consultants Pte. Ltd.,SG,Singapore,Singapore,,1.0,0.12,0.0,0.0,1.0,Matched,High
+285,Kahoot! Denmark ApS,DK,Denmark,Copenhagen,14b174a0-93e5-11eb-8ad6-7326edce8d21,Kahoot,NO,Norway,Oslo,kahoot.com,0.6667,0.0,0.0,0.06,0.7267,Matched,Medium
+286,KAMTOWER DANMARK A/S,DK,Denmark,Copenhagen,4e032ab4-1240-11ec-943a-2bbc08a0d40e,KAMTOWER,IN,India,Gurugram,kamtower.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+287,KANTAR TNS AS,NO,Norway,Oslo,0013bee4-93e5-11eb-b89f-536884b3e7dd,Kantar,NO,Norway,Oslo,kantar.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+288,"Kaon Broadband Co.,Ltd.",KR,South Korea,Seongnam-si,39d1a58b-0586-11ec-ad6d-99fb67e6c4ba,KAON BROADBAND,KR,South Korea,Seongnam-si,kaonbroadband.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+289,KERRY FREIGHT PAKISTAN (PRIVATE) LIMITED,PK,Pakistan,,da7ed6a5-fb93-11ee-aa89-23a399016fc1,Kerry Freight Pakistan PVT LTD.,PK,Pakistan,Karachi,,0.9286,0.12,0.0,0.0,1.0,Matched,High
+290,Kerry Logistics Network Limited,HK,Hong Kong,Kwai Chung,65474a0b-1868-11f0-87d6-d79637eee6c5,Kerry Logistics,US,United States,Spearfish,kerrylogisticsllc.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+291,KINLY HOLDING AS,NO,Norway,Stavanger,cadcb2e7-93e4-11eb-9937-4fab995bf8ff,Kinly,IN,India,Bengaluru,kinly.com,0.6087,0.0,0.0,0.06,0.6687,Matched,Medium
+292,KINNARPS A/S,DK,Denmark,Brøndby,7f051c4b-93e4-11eb-8859-29e7c34dee35,Kinnarps Group,SE,Sweden,Falköpings Kommun,kinnarps.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+293,KLM-ROYAL DUTCH AIRLINES Filial av utenlandsk foretak.,NO,Norway,Oslo,db8d8f95-f669-11ed-a149-9b392686bc00,Foretak. KLM-Royal Dutch Airlines filial Av utenlandsk,NO,Norway,Oslo,,0.8491,0.12,0.06,0.0,1.0,Matched,High
+294,KM TELECOM DANMARK A/S,DK,Denmark,Fredericia Municipality,483419e2-93e5-11eb-8474-3bbe2d07207d,KM TELECOM,DK,Denmark,Fredericia Municipality,km-telecom.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+295,KMD Venture A/S,DK,Denmark,Ballerup,39f1ad9b-f087-11ee-a97e-aba48fc57c0f,KMD-venture -,US,United States,Pasadena,kmdventuregroupllc.com,0.8462,0.0,0.0,0.06,0.9062,Matched,High
+296,KODA,DK,Denmark,Copenhagen,b8aad003-046a-11ed-b18e-07bfbde14f48,Koda Talent,GB,United Kingdom,London,kodatalent.com,0.5333,0.0,0.0,0.06,0.5933,Unmatched,Low
+297,KOLEGRUPPEN OST ApS,DK,Denmark,Ishøj Municipality,48005fb1-93e5-11eb-8474-3bbe2d07207d,Kølegruppen Øst ApS.,DK,Denmark,Silkeborg,koelegruppen.dk,0.8667,0.12,0.0,0.0,0.9867,Matched,High
+298,KOMMANDITAKTIESELSKABET FREDERIKSSUND SHOPPINGCENTER,DK,Denmark,Aalborg,0682f388-10f5-11ec-9a79-a50f34f12a32,Frederikssund ANTI-RUST,DK,Denmark,Frederikssund,frederikssund-antirust.dk,0.4533,0.12,0.0,0.06,0.6333,Matched,Medium
+299,KORN FERRY (UK) LIMITED,GB,United Kingdom,London,2a5d0b59-1b05-11ec-8de4-3bb83042adac,Korn Ferry,GB,United Kingdom,London,,0.8696,0.12,0.06,0.0,1.0,Matched,High
+300,Kpmg AS Hovedkontor,NO,Norway,Oslo,356e41bd-fb9e-11ee-ba90-53dd1ce05e6d,KPMG - Hamar,NO,Norway,Alta,,0.5385,0.12,0.0,0.0,0.6585,Matched,Medium
+301,KROLL ASSOCIATES U.K. LIMITED,GB,United Kingdom,London,52c95451-18ff-11f0-b726-e3ae0b5c2c98,Kroll,GB,United Kingdom,London,krollescrow.com,0.5455,0.12,0.06,0.06,0.7855,Matched,Medium
+302,Kromann Reumert,DK,Denmark,Copenhagen,656bc70b-504e-11ef-81e3-8ddc2cd2c05e,Miljøretlig Forskningsportal MRF,DK,Denmark,Copenhagen,,0.8824,0.12,0.06,0.0,1.0,Matched,High
+303,LOXYSOFT AS,NO,Norway,Oslo,ccb5e8c5-49ac-11ef-9397-29a989c8ce8f,Loxysoft,SE,Sweden,Östersunds Kommun,loxysoft.se,1.0,0.0,0.0,0.06,1.0,Matched,High
+304,LEASE PLAN FINANS A/S,DK,Denmark,Brøndby,165d28d0-93e5-11eb-8ad6-7326edce8d21,LEASEPLAN,NL,Netherlands,Amsterdam,leaseplan.com,0.6316,0.0,0.0,0.06,0.6916,Matched,Medium
+305,LeasePlan Sverige AB,SE,Sweden,Solna,fb1700e9-1b5d-11ec-9e2d-97948a03f19d,Leaseplan,SE,Sweden,Solna,leaseplan.se,0.6923,0.12,0.06,0.06,0.9323,Matched,High
+306,LEOCH BATTERY PTE. LTD.,SG,Singapore,Singapore,cfd5bd53-93e4-11eb-a746-fdabd18be9c6,Leoch Battery,IN,India,Bangalore,leoch.in,1.0,0.0,0.0,0.06,1.0,Matched,High
+307,LINKEDIN IRELAND UNLIMITED COMPANY,IE,Ireland,Dublin 2,48f6a691-93e5-11eb-8859-29e7c34dee35,Locateai,US,United States,San Francisco,locate.ai,1.0,0.0,0.0,0.0,1.0,Matched,High
+308,LINKEDIN SINGAPORE PTE. LTD.,SG,Singapore,Singapore,bd538962-a9a1-11ec-819d-93d1c51cb0f0,Linkedin Local Singapore,SG,Singapore,Singapore,localx.org,0.8571,0.12,0.06,0.0,1.0,Matched,High
+309,L.M. Ericsson Bangladesh Ltd.,BD,Bangladesh,,8fc467df-1b06-11ec-a68d-499e0c2c3a34,LM Ericsson Bangladesh Ltd.,BD,Bangladesh,Chattogram,,0.9778,0.12,0.0,0.0,1.0,Matched,High
+310,SCANOPTIK A/S,DK,Denmark,Aalborg,5e5c806a-15d2-11ee-91ed-73baf7a27807,Scan. Tek. Optik ApS.,DK,Denmark,Roskilde,,0.6667,0.12,0.0,0.0,0.7867,Matched,Medium
+311,LOYALTY AS,NO,Norway,Oslo,3700913b-93e5-11eb-a746-fdabd18be9c6,Loyalty,NO,Norway,Oslo,loyalty.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+312,MAKIO ApS,DK,Denmark,Copenhagen,b43ac8b9-93e4-11eb-a746-fdabd18be9c6,MAKIO,DK,Denmark,Copenhagen Municipality,makio.dk,1.0,0.12,0.0,0.06,1.0,Matched,High
+313,Manpower Student AB,SE,Sweden,Solna,194b4815-93e5-11eb-a736-0f5b20ecb2f1,Manpower,SE,Sweden,Solna,manpower.se,0.8387,0.12,0.06,0.06,1.0,Matched,High
+314,MANPOWER AS,NO,Norway,Oslo,753387b2-93e4-11eb-aa66-9b8d95e2171b,MANPOWER,NO,Norway,Oslo,manpower.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+315,Mapspeople A/S,DK,Denmark,Nørresundby,7f74ce0f-93e4-11eb-91fb-73d498260b10,MapsIndoors,,,,mapsindoors.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+316,MARKEDSSJEFENE AS,NO,Norway,Oslo,49eaca92-93e5-11eb-a33a-a3dfba582839,Markedssjefene,NO,Norway,Oslo,markedssjefene.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+317,JLT Denmark A/S,DK,Denmark,Lyngby-Taarbæk Municipality,002ff970-93e5-11eb-8ad6-7326edce8d21,Colas Danmark,DK,Denmark,Horsens,colas.dk,0.8125,0.12,0.0,0.0,0.9325,Matched,High
+318,MARSH & MCLENNAN AGENCIES AS,NO,Norway,Oslo,953c0129-060a-11ec-94fc-9b7b69f43bc0,Pure Agency,NO,Norway,Oslo,pureagency.no,0.6111,0.12,0.06,0.0,0.7911,Matched,Medium
+319,Maven Wireless Sweden AB,SE,Sweden,Stockholms Kommun,86550f01-93e4-11eb-97db-273ba5953680,Maven Wireless,SE,Sweden,Stockholms Kommun,mavenwireless.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+320,MAVENIR SYSTEMS AB,SE,Sweden,Solna,778051d9-057a-11ec-b41b-d7058b59cf68,Mavenir Systems Inc.,GB,United Kingdom,Henley-on-Thames,postsell.trade,1.0,0.0,0.0,0.0,1.0,Matched,High
+321,MAVENIR SYSTEMS LIMITED,GB,United Kingdom,Reading,7f4f92c2-93e4-11eb-a736-0f5b20ecb2f1,Mavenir,US,United States,Richardson,mavenir.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+322,MAVENIR SYSTEMS UK LIMITED,GB,United Kingdom,Reading,778051d9-057a-11ec-b41b-d7058b59cf68,Mavenir Systems Inc.,GB,United Kingdom,Henley-on-Thames,postsell.trade,0.9091,0.12,0.0,0.0,1.0,Matched,High
+323,Measat Satellite Systems Sdn. Bhd.,MY,Malaysia,Sepang,1fb93f4c-93e5-11eb-a736-0f5b20ecb2f1,MEASAT,MY,Malaysia,Cyberjaya,measat.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+324,Media Times Limited,PK,Pakistan,Lahore District,37de0385-e6d6-11ed-8bb1-3d6aecbca671,Media Times Ltd.,PK,Pakistan,Lahore,,1.0,0.12,0.0,0.0,1.0,Matched,High
+325,MEISEL EIENDOM AS,NO,Norway,Lier,ca6898fe-0d75-11ec-bc3a-abf705312cc2,Meisel AS,NO,Norway,,meisel.no,0.6,0.12,0.0,0.06,0.78,Matched,Medium
+326,META PLATFORMS IRELAND LIMITED,IE,Ireland,,68a204a1-a872-11ed-a172-c70b75c2da79,META World,IE,Ireland,Dublin,metaworld.ie,0.75,0.12,0.0,0.06,0.93,Matched,High
+327,MICROSOFT IRELAND OPERATIONS LIMITED,IE,Ireland,Dublin,146bd77c-4d69-11ed-b869-0b9c3de59569,Microsoft Ireland Operations,IE,Ireland,Dublin,nowubuy.shop,1.0,0.12,0.06,0.0,1.0,Matched,High
+328,MICROSOFT NORGE AS,NO,Norway,Oslo,4c721116-1afb-11ec-8511-032f81df2a60,Microsoft Norway,NO,Norway,Oslo,microsoft.no,0.8387,0.12,0.06,0.06,1.0,Matched,High
+329,MICROSOFT REGIONAL SALES PTE. LTD.,SG,Singapore,Singapore,bbfc7c57-a379-11ed-8bd9-e537e5b659ad,Microsoft Regional Sales Corporation,SG,Singapore,,,1.0,0.12,0.0,0.0,1.0,Matched,High
+330,ABC KANTINEAUTOMATER ApS,DK,Denmark,Høje-Taastrup Municipality,2c53d1f1-6cf9-11ec-a598-5f2181f71be8,ABC Spilleautomater,DK,Denmark,Frederiksberg,abcspilleautomater.dk,0.7692,0.12,0.0,0.06,0.9492,Matched,High
+331,NW GRUPPEN A/S,DK,Denmark,Hedensted,008645a7-332c-11ec-ba1b-799c0ee08065,SJ Gruppen,DK,Denmark,Faaborg,sj-container.dk,0.6667,0.12,0.0,0.0,0.7867,Matched,Medium
+332,"MIXPANEL, INC.",US,United States,San Francisco,77d52496-a7a1-11ef-a26f-f9862781b25f,Mixpanel services,GB,United Kingdom,Edinburgh,mixpanelservices.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+333,MNEMONIC AS,NO,Norway,Oslo,009eefe5-6cd6-11ec-b931-5fa4a2660989,Mnemonic,PT,Portugal,,mnemonic.pt,1.0,0.0,0.0,0.06,1.0,Matched,High
+334,MobilePeople ApS,DK,Denmark,Herlev Municipality,a112cce1-0fd4-11ec-bad9-ebcc1813e8d3,Mobilepeople,DK,Denmark,Herlev,mobilepeople.dk,1.0,0.12,0.0,0.06,1.0,Matched,High
+335,"MOBILEUM, INC.",US,United States,Cupertino,06e7cc3b-aec8-11ed-917a-a9ac0bf7643e,Mobileum,US,United States,Cupertino,,1.0,0.12,0.06,0.0,1.0,Matched,High
+336,MODULEX DANMARK A/S,DK,Denmark,Billund,40e47543-93e5-11eb-8ad6-7326edce8d21,Modulex,DK,Denmark,Billund,modulex.com,0.8235,0.12,0.06,0.06,1.0,Matched,High
+337,Monday. Kum Ltd.,IL,Israel,Tel Aviv-Yafo,26d266d2-8525-11ec-885c-d7d64dcdf3b6,monday U,IL,Israel,Tel Aviv,monday-university.com,0.8889,0.12,0.0,0.06,1.0,Matched,High
+338,Mustika Teratai Sdn. Bhd.,MY,Malaysia,Johor Bahru,b67a2282-e926-11ed-bb20-d929ca7b3418,Mustika Teratai Sdn. Bhd.,MY,Malaysia,Johor Bahru,,1.0,0.12,0.06,0.0,1.0,Matched,High
+339,NAGARRO AS,NO,Norway,Oslo,227b170c-12dc-11ec-9dca-f567cb1bbc98,Nagarro AG,DE,Germany,Munich,scada-xsight.de,1.0,0.0,0.0,0.0,1.0,Matched,High
+340,NAGARRO ENTERPRISE SERVICES PRIVATE LIMITED,IN,India,Punjabi Bagh,9e554ce0-9be1-11ec-abc1-152b394c15b6,Technowell,IN,India,Hyderabad,technowell.org.in,0.8219,0.12,0.0,0.0,0.9419,Matched,High
+341,NEC CORPORATION,JP,Japan,Tokyo,c43c3a03-93e4-11eb-8e19-198fb02d6f96,NEC Corporation of Malaysia,JP,Japan,Tokyo,nec.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+342,NEC CORPORATION OF MALAYSIA SDN. BHD.,MY,Malaysia,Kuala Lumpur,24db63d1-8aa4-11ec-9150-8d453a1e7910,NEC Corporation Of Malaysia Sdn. Bhd.,MY,Malaysia,Kuala Lumpur,,1.0,0.12,0.06,0.0,1.0,Matched,High
+343,NEC Scandinavia Aktiebolag,SE,Sweden,Stockholms Kommun,017131b8-046b-11ec-8cc5-dd2bf7d5b9b0,Scandinavian Packages,SE,Sweden,Järfälla,scandinavianpackages.com,0.6809,0.12,0.0,0.06,0.8609,Matched,High
+344,NEMTILMELD.DK ApS,DK,Denmark,Nørresundby,0cf1a919-93e5-11eb-86dd-ffbd1b53140e,NemTilmeld,DK,Denmark,Nørresundby,nemtilmeld.dk,0.8696,0.12,0.06,0.06,1.0,Matched,High
+345,Nepa AB,SE,Sweden,Stockholm,0c423876-0db9-11ec-b2c4-4d7effb1fb54,LivinLovinBali,,,,livelikeyoga.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+346,NERAS DIREKTE AS,NO,Norway,Drammen,a19f2484-93e4-11eb-b4a6-27899be4e45d,Neras direkte,NO,Norway,Trondheim,nerasdirekte.no,1.0,0.12,0.0,0.06,1.0,Matched,High
+347,Nestor Cables Oy,FI,Finland,Oulu,83ad4797-93e4-11eb-97db-273ba5953680,Nestor Cables,FI,Finland,Oulu,nestorcables.fi,1.0,0.12,0.06,0.06,1.0,Matched,High
+348,NET ONE ASIA PTE. LTD.,SG,Singapore,Singapore,0b7c5fa4-ff7c-11eb-827e-6ff3a5df42cb,Net Zero Asia,SG,Singapore,Singapore,netzero.asia,0.8,0.12,0.06,0.06,1.0,Matched,High
+349,NETIC A/S,DK,Denmark,Aalborg,3e619af8-93e5-11eb-8859-29e7c34dee35,Netic,DK,Denmark,Aalborg,netic.dk,1.0,0.12,0.06,0.06,1.0,Matched,High
+350,NETS DANMARK A/S,DK,Denmark,Ballerup,1821bc30-93e5-11eb-a746-fdabd18be9c6,Nets group,DK,Denmark,Ballerup,nets.eu,0.9375,0.12,0.06,0.06,1.0,Matched,High
+351,New Skies Satellites B.V.,NL,Netherlands,The Hague,1238cd68-9cd4-11ef-b56b-31d2bc338e4f,New Skies Satellites B.V.,NL,Netherlands,The Hague,,1.0,0.12,0.06,0.0,1.0,Matched,High
+352,NEWS PUBLICATIONS (PRIVATE) LIMITED,PK,Pakistan,Karachi,98bdcc4e-0ece-11ec-8f6e-c368f4fbdb63,OK! Pakistan,PK,Pakistan,Karachi Division,okpakistan.com,0.8235,0.12,0.0,0.0,0.9435,Matched,High
+353,NEXCOM A/S,DK,Denmark,Copenhagen,4e2b08a3-a477-11ed-8bb2-9375f2c4b1be,Nexcom A/S.,DK,Denmark,Copenhagen,nexcom.dk,1.0,0.12,0.06,0.06,1.0,Matched,High
+354,NOITSO A/S,DK,Denmark,Copenhagen,0bc250d0-93e5-11eb-b5f6-816dd10ac7b0,Experian,DK,Denmark,Copenhagen,experian.dk,1.0,0.12,0.06,0.0,1.0,Matched,High
+355,Nokia Innovations Oy,FI,Finland,Espoo,3d547a04-72bb-11ec-b5ce-b3bda5adefa4,Nokia Foundation,FI,Finland,Espoo,nokiafoundation.com,0.7273,0.12,0.06,0.06,0.9673,Matched,High
+356,NOKIA SERVICES AND NETWORKS MALAYSIA SDN. BHD.,MY,Malaysia,,74601f29-1afc-11ec-aa0f-ab42aaaa4d70,Nokia Solutions And Networks Sdn Bhd.,MY,Malaysia,Kuala Lumpur,,0.75,0.12,0.0,0.0,0.87,Matched,High
+357,NOKIA SOLUTIONS AND NETWORKS NORGE AS,NO,Norway,Bærum,5c494e9a-1b04-11ec-b160-7721fd8862eb,Nokia solutions And Networks Norge AS,NO,Norway,Oslo,,1.0,0.12,0.0,0.0,1.0,Matched,High
+358,Nokia Solutions and Networks Oy,FI,Finland,Espoo,1d0e5cd1-0a98-11ec-bfa5-67a4bc68de73,HEXA-X Consortium,FI,Finland,Espoo,hexa-x.eu,1.0,0.12,0.06,0.0,1.0,Matched,High
+359,"NORDEA BANK ABP, FILIAL I NORGE",NO,Norway,Oslo,3cdcf6c0-93e5-11eb-919a-b3f9a5ad205c,Nordea Bank,NO,Norway,Oslo,nordea.no,0.7234,0.12,0.06,0.06,0.9634,Matched,High
+360,NORDIC COMPUTER A/S,DK,Denmark,Nørresundby,affc63f0-0394-11ed-9b1b-6d2c9309a5b2,Nordic Computer,DK,Denmark,Nørresundby,nordiccomputer.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+361,NORDIX DATA AS,NO,Norway,Tromsø,8449aea3-93e4-11eb-86dd-ffbd1b53140e,Nordix Data,NO,Norway,Tromsø,nordix.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+362,DMA Research A/S,DK,Denmark,Copenhagen,14341f64-6d0f-11ec-a9c9-8367d3f7e8dd,DMA Analytics,SV,El Salvador,Santa Tecla,dmaanalytics.com,0.6809,0.0,0.0,0.06,0.7409,Matched,Medium
+363,NORWEGIAN AIR SHUTTLE AS (PS),NO,Norway,Ullensaker,d3abb197-0550-11ec-a49b-69a31ce8af0d,Norwegian Air Shuttle,NO,Norway,Bærum,norwegianair.ru,0.9333,0.12,0.0,0.06,1.0,Matched,High
+364,NOVATARIS A/S,DK,Denmark,Copenhagen,1da9722c-93e5-11eb-86dd-ffbd1b53140e,Novataris,DK,Denmark,Copenhagen,novataris.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+365,Ntt (Thailand) Ltd,TH,Thailand,Bangkok,5212c34c-f8af-11ed-b2ae-8f7420b1f92e,NTT DATA Thailand,TH,Thailand,Bangkok,,0.8276,0.12,0.06,0.0,1.0,Matched,High
+366,NTT ASIA PACIFIC HOLDINGS PTE. LIMITED,SG,Singapore,Singapore,04ffa9f7-93e5-11eb-8ad6-7326edce8d21,Amazon,SG,Singapore,Singapore,amazon.sg,0.7541,0.12,0.06,0.0,0.9341,Matched,High
+367,NTT DATA Business Solutions Korlatolt Felelossegu Tarsasag,HU,Hungary,Budapest,0af0a050-8b80-11ed-8ab5-9d5cf8400908,Autent Solutions,HU,Hungary,Budapest,autentsolutions.hu,0.7048,0.12,0.06,0.0,0.8848,Matched,High
+368,ITELLIGENCE A/S,DK,Denmark,,199a216c-a172-11ef-986c-f747ad1123c9,itelligence AG - SAP Berater - Geschäftsstelle Stuttgart,DE,Germany,Bielefeld,itelligencegroup.com,0.8462,0.0,0.0,0.06,0.9062,Matched,High
+369,Ntt Malaysia Solutions Sdn. Bhd.,MY,Malaysia,Petaling Jaya,949c9b55-93e4-11eb-8474-3bbe2d07207d,Malaysia Microelectronic Solutions,MY,Malaysia,Petaling Jaya,my-ms.com,0.7222,0.12,0.06,0.0,0.9022,Matched,High
+370,Ntt Msc Sdn. Bhd.,MY,Malaysia,Petaling Jaya,f54e7c57-09a8-11ec-b107-7d1f4b2cae2a,MYNAP,MY,Malaysia,Cyberjaya,mynap.my,1.0,0.12,0.0,0.0,1.0,Matched,High
+371,OCH A/S,DK,Denmark,Copenhagen,a25c4651-1e9d-11ef-8493-1bd9c889e9e7,Och DK A/S.,DK,Denmark,Copenhagen,,0.8235,0.12,0.06,0.0,1.0,Matched,High
+372,OK A.M.B.A.,DK,Denmark,Aarhus Municipality,d9669f7b-93e4-11eb-91fb-73d498260b10,OK a.m.b.a,DK,Denmark,Copenhagen,ok.dk,1.0,0.12,0.0,0.0,1.0,Matched,High
+373,Omd (M) Sdn. Bhd.,MY,Malaysia,Petaling Jaya,a54919b7-93e4-11eb-b4a6-27899be4e45d,OMD World Imaging,MY,Malaysia,Kuala Lumpur,omdworldimaging.com,0.65,0.12,0.0,0.06,0.83,Matched,High
+374,OMD AS,NO,Norway,Oslo,00a0e3b5-93e5-11eb-9937-4fab995bf8ff,OMD,PT,Portugal,Porto,omd.pt,1.0,0.0,0.0,0.06,1.0,Matched,High
+375,Media Direction A/S,DK,Denmark,Copenhagen,ac63db81-72e7-11ec-8200-bfd1296681fb,New Media Direction,DK,Denmark,Copenhagen,newmediadirection.dk,0.7895,0.12,0.06,0.06,1.0,Matched,High
+376,OMEGA EXIM LIMITED,BD,Bangladesh,Dhaka Metropolitan,1e65962d-93e5-11eb-b5f6-816dd10ac7b0,Omega Exim Limited,BD,Bangladesh,Dhaka,omegaeximltd.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+377,OMNICOM MEDIA GROUP AS,NO,Norway,Oslo,56287c74-2509-11ec-bde8-71cf682bd51e,Omnicom Media Group AS,NO,Norway,Oslo,,1.0,0.12,0.06,0.0,1.0,Matched,High
+378,OMNICOM MEDIA GROUP ASIA PACIFIC PTE. LTD.,SG,Singapore,Queenstown,c1a538ea-8a9a-11ec-a4f2-5511448670fd,Omnicom Media Group Asia Pacific,SG,Singapore,,,1.0,0.12,0.0,0.0,1.0,Matched,High
+379,ON THE SPOT A/S,DK,Denmark,Copenhagen,50a6dd3e-c175-11ec-8c4a-c37e31e9be9e,ON THE SPOT,DK,Denmark,Copenhagen,,0.8462,0.12,0.06,0.0,1.0,Matched,High
+380,ONETRUST TECHNOLOGY LIMITED,GB,United Kingdom,London,331fd4a0-93e5-11eb-97db-273ba5953680,OneTrust,US,United States,Atlanta,onetrust.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+381,Oracle Corporation (Thailand) Co Ltd,TH,Thailand,Bang Rak District,28c323bf-1b00-11ec-8cde-5bc5ac073f72,Oracle Thailand,TH,Thailand,Bang Rak Subdistrict,,1.0,0.12,0.0,0.0,1.0,Matched,High
+382,Oracle Corporation Malaysia Sdn. Bhd.,MY,Malaysia,,e7d22eb0-a77f-11ed-8bb8-ef0b0dae19c8,Kasan Corporation M Sdn Bhd.,MY,Malaysia,Kuala Lumpur,kasan.com.my,0.8,0.12,0.0,0.0,0.92,Matched,High
+383,ORACLE DANMARK APS,DK,Denmark,,870eb57e-1b04-11ec-98ad-4b5172a2ed18,Oracle Danmark,DK,Denmark,Gentofte Municipality,,1.0,0.12,0.0,0.0,1.0,Matched,High
+384,ORACLE NORGE AS,NO,Norway,Bærum,147df165-1b04-11ec-9b02-8dfd4ec6ef01,Oracle Norge AS,NO,Norway,Bærum,,1.0,0.12,0.06,0.0,1.0,Matched,High
+385,ORACLE SVENSKA AB,SE,Sweden,,9618c304-6ce1-11ed-809b-653634c631b4,Oracle Pet,SE,Sweden,Västerås Kommun,oraclepet.com,0.6667,0.12,0.0,0.06,0.8467,Matched,High
+386,Orbis Oy,FI,Finland,Vantaa,80ea7e12-93e4-11eb-be3a-7f925cb94351,Worbis,FI,Finland,Vantaa,orbis.fi,1.0,0.12,0.06,0.06,1.0,Matched,High
+387,OROGENIC ApS,DK,Denmark,Vejle,5b7b8ba0-9bd7-11ec-ab8f-17d84a047e5e,Orogenic,NO,Norway,Skjetten,orogenic.no,1.0,0.0,0.0,0.06,1.0,Matched,High
+388,"ORRICK, HERRINGTON & SUTCLIFFE (UK) LLP",GB,United Kingdom,London,14907f20-93e5-11eb-a736-0f5b20ecb2f1,Orrick Herrington & Sutcliffe,US,United States,San Francisco,orrick.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+389,P1 SECURITY,FR,France,Paris,cd85b2eb-93e4-11eb-b5f6-816dd10ac7b0,P1 Security,FR,France,Paris,p1sec.com,1.0,0.12,0.06,0.0,1.0,Matched,High
+390,"Paco Casa Co.,Ltd.",TH,Thailand,Bang Kapi District,6dd0de70-a7a9-11ed-b250-d1c44dcd1aef,PACO CASA a,TH,Thailand,Bangkok,pacocasa.co.th,1.0,0.12,0.0,0.06,1.0,Matched,High
+391,PAKISTAN INSTITUTE OF NUCLEAR SCIENCE & TECHNOLOGY (PINSTECH),PK,Pakistan,Islamabad,09d8b5fe-ecdb-11ee-96d4-63842c7d9e5f,Pakistan Institute of Nuclear Science & Technology,PK,Pakistan,Islamabad,,0.9143,0.12,0.06,0.0,1.0,Matched,High
+392,PARENT AND FAMILY CONSULTING LIMITED,GB,United Kingdom,London,10dd8776-724b-11ec-9e45-ddda6fbc521a,Parent Zone Local,GB,United Kingdom,London,parentzone.org.uk,1.0,0.12,0.06,0.06,1.0,Matched,High
+393,PELATRO LIMITED,GB,United Kingdom,London,8bcce5c1-8aa9-11ec-aad9-15d72f2b9d1a,Pelatro,IN,India,Bengaluru,,1.0,0.0,0.0,0.0,1.0,Matched,High
+394,Varsta Software,FI,Finland,Tampere,c309a60b-27bf-11ef-815c-4d862d07c012,Varsta Petri,FI,Finland,Helsinki,,0.6667,0.12,0.0,0.0,0.7867,Matched,Medium
+395,PING IT A/S,DK,Denmark,Aalborg Municipality,424a94f5-93e5-11eb-8474-3bbe2d07207d,Ping IT,DK,Denmark,Svenstrup,pingit.dk,1.0,0.12,0.0,0.06,1.0,Matched,High
+396,Playable ApS,DK,Denmark,Aarhus,059fe5f2-722e-11ec-b185-63985dd7a405,Playable,,,,playable.site,1.0,0.0,0.0,0.06,1.0,Matched,High
+397,PLESNER Advokatpartnerselskab,DK,Denmark,Copenhagen,7fa72db5-0f6c-11ec-9bfa-136d28477cfe,Konkurrenceretsforeningen,DK,Denmark,Copenhagen Municipality,konkurrenceretsforeningen.dk,1.0,0.12,0.0,0.0,1.0,Matched,High
+398,PLP INVEST/EJENDOMME A/S,DK,Denmark,Odense Kommune,602ace8c-0c5e-11ec-b66a-97ea7481e556,PLP Invest Ejendomme,DK,Denmark,Odense,plp-ejendomme.dk,1.0,0.12,0.0,0.06,1.0,Matched,High
+399,"PLURALSIGHT, LLC",US,United States,Draper,16f3bda9-055e-11ec-912d-93da5cd6dce1,Pluralsight,US,United States,Draper,tordkalvenes.com,1.0,0.12,0.06,0.0,1.0,Matched,High
+400,PM ENERGI A/S,DK,Denmark,Brønderslev,b529e3a6-93e4-11eb-8859-29e7c34dee35,Pm energi,DK,Denmark,Brønderslev,pmenergi.dk,1.0,0.12,0.06,0.06,1.0,Matched,High
+401,Postnord Danmark (B2452),DK,Denmark,Copenhagen,fac6c825-93e4-11eb-86dd-ffbd1b53140e,PostNord,DK,Denmark,Copenhagen,postnord.dk,0.8421,0.12,0.06,0.06,1.0,Matched,High
+402,POSTEN BRING AS,NO,Norway,Oslo,42c3ecf7-1d65-11ee-9df5-e543427f87fa,Posten Bring,NO,Norway,Oslo,postenbring.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+403,DATA SCANNING A/S,DK,Denmark,Copenhagen,93cb1a81-93e4-11eb-a746-fdabd18be9c6,Scanning,DK,Denmark,Albertslund Municipality,scanning.dk,0.8276,0.12,0.0,0.06,1.0,Matched,High
+404,PostNord Stralfors AB,SE,Sweden,Ljungby,d330a82b-93e4-11eb-86dd-ffbd1b53140e,PostNord Stralfors,SE,Sweden,Solna,stralfors.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+405,PRICEWATERHOUSECOOPERS STATSAUTORISERET REVISIONSPARTNERSELSKAB,DK,Denmark,Copenhagen,c2d2c772-e602-11ed-aaf1-a9bb6aa25f65,Pricewaterhousecoopers Statsautoriseret Revisionspartnerselskab,DK,Denmark,Odense,,1.0,0.12,0.0,0.0,1.0,Matched,High
+406,PRICEWATERHOUSECOOPERS AS,NO,Norway,Oslo,c9fff632-b92f-11ed-9c54-a9ebd1a1f32a,PricewaterhouseCoopers AS,EE,Estonia,Tallinn,,1.0,0.0,0.0,0.0,1.0,Matched,High
+407,PROPAKISTANI SOLUTIONS (PRIVATE) LIMITED,PK,Pakistan,,d6682c74-93e4-11eb-919a-b3f9a5ad205c,ProPakistani,PK,Pakistan,,propakistani.pk,0.5714,0.12,0.0,0.06,0.7514,Matched,Medium
+408,DRAKA NORSK KABEL AS,NO,Norway,Drammen,7e5f9a13-fc5f-11ec-8d0e-4949cc357430,Antras,NO,Norway,Drammen,antras.no,0.3,0.12,0.06,0.0,0.48,Unmatched,Low
+409,Publicis Groupe Holdings B.V.,NL,Netherlands,,00f0d873-93e5-11eb-8474-3bbe2d07207d,Publicis Groupe,NL,Netherlands,Amsterdam,publicisgroupe.nl,0.7273,0.12,0.0,0.06,0.9073,Matched,High
+410,QCC GLOBAL LIMITED,GB,United Kingdom,Wells,c4faca44-726b-11ec-822b-fb63e010c05b,QCC global,,,,qcc-global.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+411,QCC INTERSCAN LTD,GB,United Kingdom,Wells,5a4d70a9-183a-11f0-8286-8d0ea701f907,Interscan Transportation,GB,United Kingdom,Uxbridge,interscanltd.co.uk,0.8182,0.12,0.0,0.06,0.9982,Matched,High
+412,QLIKTECH DENMARK ApS,DK,Denmark,Copenhagen,0054d420-11a8-11ec-a2c4-217a4c183987,Birk Denmark,DK,Denmark,Skive Municipality,birkdenmark.com,0.7143,0.12,0.0,0.06,0.8943,Matched,High
+413,QlikTech International Markets AB,SE,Sweden,,6e78222b-9df5-11ef-a80f-179817213e61,QLIKTECH INTERNATIONAL MARKETS AB.,SE,Sweden,Lund,,1.0,0.12,0.0,0.0,1.0,Matched,High
+414,QlikTech Nordic AB,SE,Sweden,,fc79d9a6-1107-11ec-bbe3-c145ce154900,Qlik,US,United States,King Of Prussia,m88duwang31.com,0.7273,0.0,0.0,0.0,0.7273,Matched,Medium
+415,"QUALTRICS, LLC",US,United States,,2ce34da1-93e5-11eb-90d2-e3355a7e800b,Dynasylan,IE,Ireland,Dublin 2,silfin.de,1.0,0.0,0.0,0.0,1.0,Matched,High
+416,QUESTBACK AS,NO,Norway,Oslo,3f8e5cd7-3232-11ef-bd72-295e4c131f47,Questback Group,SE,Sweden,Stockholm,,1.0,0.0,0.0,0.0,1.0,Matched,High
+417,Radio Frequency Systems Gesellschaft mit beschrankter Haftung,DE,Germany,Hanover,7e7ca675-0db6-11ec-aaad-e5a5ee267b5b,Radio Frequency Systems,DE,Germany,Hanover,rfsworld.net,0.5476,0.12,0.06,0.0,0.7276,Matched,Medium
+418,RAJAH & TANN,SG,Singapore,Singapore,d107ada1-93e4-11eb-8859-29e7c34dee35,Rajah & Tann,SG,Singapore,Singapore,rajahtannasia.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+419,RAPID7 INTERNATIONAL LIMITED,GB,United Kingdom,London,5fb82589-e726-11ec-b53c-81dc4e381067,Rapid7,US,United States,Boston,gcpym.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+420,Red Hat Asia Pacific Pte Ltd,SG,Singapore,Singapore,9973fa6b-8aae-11ec-be09-3b46a3ec669e,Red Hat Asia Pacific,SG,Singapore,Singapore,,1.0,0.12,0.06,0.0,1.0,Matched,High
+421,RED HAT LIMITED,IE,Ireland,Cork,6c583a00-93e4-11eb-b4a6-27899be4e45d,Red Hat,US,United States,Raleigh,redhat.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+422,Red Hat Malaysia Sdn. Bhd.,MY,Malaysia,,8d744e31-ca8a-11ec-bce4-ef3debe8cbb7,Red Harvest Malaysia,MY,Malaysia,Puchong,redharvestmalaysia.com,0.7273,0.12,0.0,0.06,0.9073,Matched,High
+423,RELOCATION AS,NO,Norway,Stavanger,13d6cc27-93e5-11eb-8474-3bbe2d07207d,Relocation,NO,Norway,Stavanger,relocation.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+424,RETAIL FOCUS A/S,DK,Denmark,Kongens Lyngby,6e204fd4-93e4-11eb-be5a-4f810ab55f2e,DdD Retail,DK,Denmark,Køge,dddretail.com,0.6667,0.12,0.0,0.06,0.8467,Matched,High
+425,REVEALCX LLC,US,United States,New Castle,168fa5a3-20d1-11ee-955b-359ace42ebb8,RevealCX Inc.,US,United States,New York,aiincx.com,1.0,0.12,0.0,0.0,1.0,Matched,High
+426,Rezponz A/S,DK,Denmark,Aalborg,c8b67a70-c825-11ec-89f7-7594ea00aeb1,Rezponz,DK,Denmark,Aalborg,rezponz.dk,1.0,0.12,0.06,0.06,1.0,Matched,High
+427,Rhenus Warehousing Solutions Denmark A/S,DK,Denmark,Horsens,11a58013-c50b-11ef-9531-7716dbb12d27,Rhenus Warehousing Solutions,DK,Denmark,Horsens,,0.8235,0.12,0.06,0.0,1.0,Matched,High
+428,RITTAL A/S,DK,Denmark,Vallensbæk Municipality,83718e53-1b00-11ec-a945-71766a416f0a,Rittal A/S.,DK,Denmark,Vallensbæk Municipality,rittal.dk,1.0,0.12,0.06,0.06,1.0,Matched,High
+429,RTTD LTD,GB,United Kingdom,London,b9b2d1d2-9a09-11ec-9faf-49592d66acb7,RTTD,DE,Germany,Osnabrück,rttd.de,1.0,0.0,0.0,0.06,1.0,Matched,High
+430,BRINTH & HILLERUP A/S,DK,Denmark,Aarhus,8bb3945c-12e7-11ec-92c5-236cf59fc383,Hillerup Grafisk Design,DK,Denmark,,hillerup-design.com,0.5714,0.12,0.0,0.06,0.7514,Matched,Medium
+431,SAGEMCOM BROADBAND SAS,FR,France,Rueil-Malmaison,5d42a8d2-f9d6-11ec-be61-8fd2b29bbf2d,Sagemcom Broadband SAS.,,,,sherproductions.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+432,"SAILPOINT TECHNOLOGIES, INC.",US,United States,,e1d91d63-e674-11ec-8ac8-377cee3b877e,Sailpoint Technologies,FR,France,Courbevoie,francescodibenedetto.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+433,SALESFORCE UK LIMITED,GB,United Kingdom,London,55b18d55-d241-11ed-b0bb-cddbdd10a092,Saasiforce,,,,saasiforce.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+434,SALESFORCE.COM SINGAPORE PTE. LTD.,SG,Singapore,Singapore,c2d270d1-93e4-11eb-8ad6-7326edce8d21,Salesforce,US,United States,San Francisco,salesforce.com,0.5882,0.0,0.0,0.06,0.6482,Matched,Medium
+435,Salling Group Forsikring A/S,DK,Denmark,Aarhus Municipality,893b17fe-93e4-11eb-8859-29e7c34dee35,Salling Group,DK,Denmark,Brabrand,sallinggroup.com,0.7556,0.12,0.0,0.06,0.9356,Matched,High
+436,Saluran Cekap (M) Sdn. Bhd.,MY,Malaysia,Ampang Jaya Municipal Council,b1e580a1-583d-11ec-91ee-edc6c109839b,Saluran Cekap M Sdn Bhd.,MY,Malaysia,Ampang Jaya,,1.0,0.12,0.0,0.0,1.0,Matched,High
+437,SAMSUNG ELECTRONICS NORDIC AKTIEBOLAG,SE,Sweden,Stockholms Kommun,2d6323ad-1afe-11ec-be37-19557aad561c,Samsung Electronics Nordic AB.,SE,Sweden,Stockholms Kommun,,0.8254,0.12,0.06,0.0,1.0,Matched,High
+438,SANVARU TECHNOLOGY LIMITED,IN,India,Sonipat,425606ac-93e5-11eb-919a-b3f9a5ad205c,Sanvaru Technology,IN,India,Sonipat,sanvaru.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+439,SAP DANMARK A/S,DK,Denmark,Copenhagen,011e5112-93e5-11eb-b997-8dd98d09cf25,Mercedes-Benz,DK,Denmark,Copenhagen,mercedes-benz.dk,0.65,0.12,0.06,0.0,0.83,Matched,High
+440,SAS INSTITUTE AS,NO,Norway,Oslo,06bef23d-ae8e-11ef-9eca-7fabbf10324c,SAS Institute,IN,India,Hyderabad,sasinstitute.in,1.0,0.0,0.0,0.06,1.0,Matched,High
+441,SAVILLE CONSULTING DANMARK A/S,DK,Denmark,Rudersdal Municipality,1930e241-93e5-11eb-b5f6-816dd10ac7b0,Saville Consulting Danmark,DK,Denmark,Rudersdal Municipality,savilleconsulting.dk,1.0,0.12,0.06,0.06,1.0,Matched,High
+442,SCHNEIDER ELECTRIC DANMARK A/S,DK,Denmark,Ballerup,0252d979-93e5-11eb-8859-29e7c34dee35,Schneider Electric Denmark A/S.,DK,Denmark,,studiecd.dk,0.9667,0.12,0.0,0.0,1.0,Matched,High
+443,Scrive AB,SE,Sweden,,5d7e5edc-1793-11f0-858f-75a3d79280bc,Scrive,,,,scrive.pro,1.0,0.0,0.0,0.06,1.0,Matched,High
+444,ServiceNow Nederland B.V.,NL,Netherlands,Amsterdam,00c02b8a-93e5-11eb-b997-8dd98d09cf25,RTL Telekids,NL,Netherlands,Hilversum,rtl.nl,0.7317,0.12,0.0,0.0,0.8517,Matched,High
+445,SFDC IRELAND LIMITED,IE,Ireland,Dublin,16a72a26-93e5-11eb-b5f6-816dd10ac7b0,SFDC,US,United States,Alexandria,sfdc.org,0.5,0.0,0.0,0.06,0.56,Unmatched,Low
+446,"SHANDONG SACRED SUN POWER SOURCES CO., LTD",CN,China,Qufu,19b665f0-93e5-11eb-a736-0f5b20ecb2f1,Sacred Sun,CN,China,Lucheng,sacredsun.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+447,"SHENZHEN CENTER POWER TECH. CO., LTD.",CN,China,Shenzhen,427adc04-e7a9-11ec-b6b7-8f4fbf416354,Vision_Smart_Batteries_Backup_Power,CN,China,Shenzhen,g0t8tt0j.com,1.0,0.12,0.06,0.0,1.0,Matched,High
+448,"Shenzhen Huaptec Co., Ltd",CN,China,Shenzhen,3a8a2460-a7e3-11ed-939d-fd159607542f,Huaptec Telecom,,,,huaptec.wordpress.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+449,"Shenzhen Sdmc Technology Co., Ltd",CN,China,Shenzhen,f78384d3-0673-11ec-99bb-f15d4681cfe6,SDMC Technology,CN,China,Shenzhen,sdmcdevice.com,0.7692,0.12,0.06,0.06,1.0,Matched,High
+450,"SHENZHEN SKYWORTH DIGITAL TECHNOLOGY CO., LTD.",CN,China,Shenzhen,c40b8141-e577-11ec-b41c-4133bd417942,SKYWORTH LCD,CN,China,Bao'an District,buck-store.com,0.8889,0.12,0.0,0.0,1.0,Matched,High
+451,SHIELDS ENVIRONMENTAL GROUP LTD,GB,United Kingdom,South Ockendon,c0fbb509-93e4-11eb-be5a-4f810ab55f2e,Shields Environmental,US,United States,Sanford,shields-e.com,0.875,0.0,0.0,0.06,0.935,Matched,High
+452,"Shuangdeng Group Co., Ltd.",CN,China,Taizhou,2f5615e0-0d48-11ec-baff-b3f7938105ab,Shuangdeng Group,CN,China,Taizhou,shuangdeng.com.cn,1.0,0.12,0.06,0.06,1.0,Matched,High
+453,Siae Microelettronica Sdn. Bhd.,MY,Malaysia,Petaling Jaya,1d3ad1c3-93e5-11eb-a746-fdabd18be9c6,SIAE MICROELETTRONICA,IT,Italy,Cologno Monzese,siaemic.com,0.8571,0.0,0.0,0.06,0.9171,Matched,High
+454,Siae-microelettronica - S.p.a.,IT,Italy,Cinisello Balsamo,1d3ad1c3-93e5-11eb-a746-fdabd18be9c6,SIAE MICROELETTRONICA,IT,Italy,Cologno Monzese,siaemic.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+455,Sievo Oy,FI,Finland,Helsinki,01eb2598-0dcc-11ec-82c6-9b645737676a,Sievo,FR,France,Courchapon,sievo.fr,1.0,0.0,0.0,0.06,1.0,Matched,High
+456,SIGNICAT AS,NO,Norway,Trondheim,de09c1a5-93e4-11eb-9937-4fab995bf8ff,Signicat Webshop,SE,Sweden,Stockholm,signicatswagshop.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+457,SILLEHOVED ApS,DK,Denmark,Odsherred Municipality,ab1c21c0-f8b5-11ed-a8b3-7b4d48a6e9d9,Sillehoved,DK,Denmark,Odsherred Municipality,,1.0,0.12,0.06,0.0,1.0,Matched,High
+458,SINGTEL GLOBAL INVESTMENT PTE. LTD.,SG,Singapore,Singapore,b529dc5c-2d26-11ed-b93e-25c19fb5a2fc,SOUTH EAST ASIA UK,TH,Thailand,,leodefilippis.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+459,SiPM,BE,Belgium,Hasselt,e686749e-93e4-11eb-86dd-ffbd1b53140e,School of Indian Percussion and Music,US,United States,Cedar Park,austinsipm.org,1.0,0.0,0.0,0.06,1.0,Matched,High
+460,Skillpower Services (Thailand) Co Ltd,TH,Thailand,Yan Nawa District,4d74d00b-bd14-11ed-bb0a-ad68c32a1269,ALE -Heavylift and Transport Thailand Co Ltd.,,,,325972.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+461,SKYCALL AS,NO,Norway,Bærum,426cefea-0034-11ef-a4ce-0901436a8b5f,Skycall,PH,Philippines,Mabalacat,,1.0,0.0,0.0,0.0,1.0,Matched,High
+462,Smart Media4U Technology Pte. Ltd.,SG,Singapore,Singapore,6c7eaa9a-f3e8-11ee-86d7-956187d0c2f6,SmartWristTech,SG,Singapore,Singapore,smartwristtech.company.site,0.7826,0.12,0.06,0.06,1.0,Matched,High
+463,SMART TECHNOLOGIES (BD) LIMITED,BD,Bangladesh,Dhaka,16a46b07-93e5-11eb-aa66-9b8d95e2171b,Smart Technologies BD Ltd. Store Room,BD,Bangladesh,Dhaka,smartbd.com,0.7925,0.12,0.06,0.06,1.0,Matched,High
+464,Smartly.io Holding Inc,FI,Finland,Helsinki,02ae3007-0b07-11ed-9b0c-2b52bdce42f8,Ekman Holding Oy.,FI,Finland,Lappeenranta,ekmanholding.fi,0.6452,0.12,0.0,0.06,0.8252,Matched,High
+465,SNOW SOFTWARE AB,SE,Sweden,,d7fdc096-93e4-11eb-86dd-ffbd1b53140e,SNOW SOFTWARE,SE,Sweden,Stockholm,snowsoftware.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+466,Snow Software ApS,DK,Denmark,Gladsaxe Municipality,5516dd90-aaf0-11ef-baa5-b1d00e182d98,Snow Software ApS.,DK,Denmark,,snow-software.cc,1.0,0.12,0.0,0.06,1.0,Matched,High
+467,SNOW AS,NO,Norway,Bærum,b4e8976a-1184-11ec-8bef-4988316d3539,Snow Stock,NO,Norway,Kongsberg,snowstock.no,0.5714,0.12,0.0,0.06,0.7514,Matched,Medium
+468,"SoftwareONE Co., Ltd.",TH,Thailand,Pathum Wan,c7690ff8-93e4-11eb-8859-29e7c34dee35,Comparex,DE,Germany,Leipzig,softwareone.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+469,SOFTWAREONE NORWAY AS,NO,Norway,Oslo,ca236fc9-1b01-11ec-893d-41807d3de292,SoftwareONE Norge AS,NO,Norway,Oslo,,0.8571,0.12,0.06,0.0,1.0,Matched,High
+470,SOFTWAREONE PTE. LTD.,SG,Singapore,Singapore,1c568f21-ef82-11ee-99aa-8b980cad1cb9,SoftwareOne,,,,softwareone.digital,1.0,0.0,0.0,0.06,1.0,Matched,High
+471,SONY MOBILE COMMUNICATIONS AB,SE,Sweden,Lund,5a8f78dc-126d-11ec-a0c3-f9deeb04f779,Sony Mobile SK shop,SK,Slovakia,Ružinov,galaxyshop.sk,1.0,0.0,0.0,0.0,1.0,Matched,High
+472,South Pole Sweden AB,SE,Sweden,Stockholm,2c51a7ea-d88d-11ec-8458-930fb706770a,South Pole,SE,Sweden,Stockholm,,0.7407,0.12,0.06,0.0,0.9207,Matched,High
+473,Southern Cable Sdn. Bhd.,MY,Malaysia,Kuala Ketil,450b89b9-93e5-11eb-8ad6-7326edce8d21,Southern Cable,MM,Myanmar,Yangon,southerncable.com.my,1.0,0.0,0.0,0.06,1.0,Matched,High
+474,Splunk Inc.,US,United States,,dc3d014e-25aa-11ef-84bb-3b7d91468c81,Splunk,US,United States,State College,support.splunk.psu.edu,1.0,0.12,0.0,0.06,1.0,Matched,High
+475,SPORTS STAR INTERNATIONAL (PRIVATE) LTD.,PK,Pakistan,,f7e5eff0-58e5-11ed-9cc3-5bfe46360075,Sports Star International Pvt Ltd.,PK,Pakistan,Lahore,,0.9355,0.12,0.0,0.0,1.0,Matched,High
+476,SQUARETRADE EUROPE LIMITED,MT,Malta,Birkirkara,b1d944b6-c3f6-11ec-873d-a99e5f4b7980,Square Trade,GB,United Kingdom,London,squaretrade.eu,1.0,0.0,0.0,0.06,1.0,Matched,High
+477,SQUARETRADE LIMITED,GB,United Kingdom,London,2c43d957-93e5-11eb-8474-3bbe2d07207d,SquareTrade,GB,United Kingdom,London,squaretrade.uk,1.0,0.12,0.06,0.06,1.0,Matched,High
+478,Starcom FZ-LLC,AE,United Arab Emirates,,715a75a2-08e9-11ee-ae0e-4f53274d777f,Starcominfo,AE,United Arab Emirates,Dubai,starcominfo.com,0.7619,0.12,0.0,0.06,0.9419,Matched,High
+479,STARSEED TECHNOLOGIES (S) PTE. LTD.,SG,Singapore,Geylang,8b94232d-93e4-11eb-be5a-4f810ab55f2e,StarSeed,SG,Singapore,,starseed.com.sg,0.9545,0.12,0.0,0.06,1.0,Matched,High
+480,Stena Recycling Holding AB,SE,Sweden,Gothenburg,38fea658-f90b-11ee-a0bc-b93cf9a41d3a,Stena Recycling AB - Lidköping,SE,Sweden,Lidköping,,0.875,0.12,0.0,0.0,0.995,Matched,High
+481,STORM COMMUNICATIONS AS,NO,Norway,Oslo,778a3f93-f35c-11ee-a2cf-e34c0e809adb,Storm Communications,NO,Norway,Oslo,stormhuset.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+482,SUBEX (ASIA PACIFIC) PTE. LIMITED,SG,Singapore,,c98e8805-93e4-11eb-8e19-198fb02d6f96,Subex,IN,India,Bengaluru,subex.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+483,SUBEX (UK) LIMITED,GB,United Kingdom,Harrow,c98e8805-93e4-11eb-8e19-198fb02d6f96,Subex,IN,India,Bengaluru,subex.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+484,Sutera Utama Sdn. Bhd.,MY,Malaysia,Johor Bahru,43f5c0a1-a7e2-11ed-9443-77059af26349,Sutera Utama Sdn. Bhd.,MY,Malaysia,Plentong,sutera.my,1.0,0.12,0.0,0.06,1.0,Matched,High
+485,Swichtec Power Systems Sdn. Bhd.,MY,Malaysia,Shah Alam,324b1f73-93e5-11eb-8859-29e7c34dee35,Swichtec Power Systems,MY,Malaysia,Shah Alam,swichtec.com.my,1.0,0.12,0.06,0.06,1.0,Matched,High
+486,Syarikat Takaful Malaysia Keluarga Berhad,MY,Malaysia,Kuala Lumpur,eb329782-93e4-11eb-a736-0f5b20ecb2f1,TAKAFUL MALAYSIA,MY,Malaysia,Kuala Lumpur,takaful-malaysia.com.my,1.0,0.12,0.06,0.06,1.0,Matched,High
+487,"SYNIVERSE COMMUNICATIONS, LLC",US,United States,Tampa,84e29359-93e4-11eb-a33a-a3dfba582839,Syniverse,US,United States,Tampa,syniverse.com,0.6429,0.12,0.06,0.06,0.8829,Matched,High
+488,Systems Limited,PK,Pakistan,Jindra Kalan,c5d06e91-93e4-11eb-a736-0f5b20ecb2f1,Techvista Systems,PK,Pakistan,Lahore,systemsltd.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+489,Systemteknik af 2021 A/S,DK,Denmark,Nørresundby,f79cff60-93e4-11eb-90d2-e3355a7e800b,SystemTeknik,PL,Poland,Szczecin,systemteknik.dk,0.8,0.0,0.0,0.06,0.86,Matched,High
+490,T/A POL AS,NO,Norway,Oslo,389f973e-01ee-11ec-8b61-35bce24791d3,POL,NO,Norway,Oslo,pol.no,0.6,0.12,0.06,0.06,0.84,Matched,High
+491,TALEND SINGAPORE PTE. LTD.,SG,Singapore,Singapore,6f31e6ee-93e4-11eb-b5f6-816dd10ac7b0,Talend India,FR,France,Suresnes,fae-bot.org,1.0,0.0,0.0,0.0,1.0,Matched,High
+492,Talend Sweden AB,SE,Sweden,Stockholm,4ccb39c7-c026-11ec-9880-5b9f9a6d0d58,Talend sa.,SE,Sweden,Gothenburg,investerarpengarskpj.web.app,0.6316,0.12,0.0,0.0,0.7516,Matched,Medium
+493,Talentech ApS,DK,Denmark,Copenhagen,cb7c3ae0-6db4-11ec-af89-3da650243f9a,Endustriyel Urunler A.S.,US,United States,Rose Valley,105wx.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+494,TAMPNET AS,NO,Norway,Stavanger,ef6e1e50-93e4-11eb-8ad6-7326edce8d21,Tampnet AS,NO,Norway,Stavanger,tampnet.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+495,Tata Communications International Pte. Ltd.,SG,Singapore,Singapore,2b145a02-93e5-11eb-8859-29e7c34dee35,TATA COMMUNICATIONS DIGO,SG,Singapore,,tatacommunications-ts.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+496,TATA COMMUNICATIONS INTERNATIONAL PTE. LTD.,SG,Singapore,Singapore,2b145a02-93e5-11eb-8859-29e7c34dee35,TATA COMMUNICATIONS DIGO,SG,Singapore,,tatacommunications-ts.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+497,"TATA CONSULTANCY SERVICES LIMITED, FILIAL AF TATA CONSULTANCY SERVICES LTD.,INDIEN",DK,Denmark,Copenhagen,022d980b-f3c6-11ed-b085-2f3146c45f0c,Tata Consultancy Services Chile S.A.,CL,Chile,Casablanca,,0.5825,0.0,0.0,0.0,0.5825,Unmatched,Low
+498,TATA CONSULTANCY SERVICES SVERIGE AB,SE,Sweden,,0fb6f630-08ac-11ee-8fff-592c90920b7e,Tata Consultancy Services. Sep,,,,workfood.eu,0.9032,0.0,0.0,0.0,0.9032,Matched,High
+499,TCT MOBILE INTERNATIONAL LTD.,HK,Hong Kong,Hong Kong Island,9aa73fcc-2bbb-11ef-90fc-49e996ebd993,Mobile Tech International HK Co Ltd.,HK,Hong Kong,Kwai Chung,,0.7692,0.12,0.0,0.0,0.8892,Matched,High
+500,TD SYNNEX Denmark ApS,DK,Denmark,Viborg Municipality,00e95dd3-03c4-11ec-866d-75f684b48576,Midtjysk Hundecenter,DK,Denmark,Viborg Municipality,midtjysk-hundecenter.dk,0.3784,0.12,0.06,0.0,0.5584,Unmatched,Low
+501,TEALIUM INC.,US,United States,San Diego,e99d2a75-93e4-11eb-9937-4fab995bf8ff,TEALIUM,US,United States,San Diego,tealium.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+502,"TEAM INTERNATIONAL SERVICES, INC.",US,United States,Lake Mary,2d63c842-93e5-11eb-b997-8dd98d09cf25,TEAM International,US,United States,Lake Mary,teaminternational.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+503,TECH MAHINDRA (THAILAND) COMPANY LIMITED,TH,Thailand,,30311916-93e5-11eb-8474-3bbe2d07207d,Vigotext,TH,Thailand,Pak Kret District,vigotext.com,0.7027,0.12,0.0,0.0,0.8227,Matched,High
+504,Tech Mahindra Ict Services (Malaysia) Sdn. Bhd.,MY,Malaysia,Cyberjaya,00d58859-93e5-11eb-9937-4fab995bf8ff,tech Action,MY,Malaysia,Skudai,techaction.com.my,0.5484,0.12,0.0,0.06,0.7284,Matched,Medium
+505,Tecnotree Oyj,FI,Finland,Espoo,13facf96-8b0e-11ec-9ac2-a3581310506b,Tecnotree,IN,India,Bengaluru,,1.0,0.0,0.0,0.0,1.0,Matched,High
+506,TELECOM EQUIPMENT PTE LTD,SG,Singapore,Singapore,04a78940-19a9-11ee-aec0-a1af3c434505,Telecom Equipment Pte Ltd.,SG,Singapore,Singapore,,1.0,0.12,0.06,0.0,1.0,Matched,High
+507,Telekom Malaysia Berhad,MY,Malaysia,Kuala Lumpur,19c2e92e-93e5-11eb-9937-4fab995bf8ff,Telekom Malaysia,MY,Malaysia,Cyberjaya,tm.com.my,1.0,0.12,0.0,0.0,1.0,Matched,High
+508,TELENOR SHARED SERVICES DENMARK A/S,DK,Denmark,Aalborg,bb9fa300-93e4-11eb-a33a-a3dfba582839,Telenor,DK,Denmark,Aalborg,telenor.dk,0.6,0.12,0.06,0.06,0.84,Matched,High
+509,TELENOR ASA,NO,Norway,Bærum,18792b00-93e5-11eb-8859-29e7c34dee35,Telenor,NO,Norway,Bærum,telenor.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+510,TELENOR BROADCAST HOLDING AS,NO,Norway,Bærum,342de933-93e5-11eb-9937-4fab995bf8ff,Telenor Satellite,NO,Norway,Bærum,spacenorway.com,1.0,0.12,0.06,0.0,1.0,Matched,High
+511,Telenor Connexion AB,SE,Sweden,Solna,f0d7e780-93e4-11eb-8e19-198fb02d6f96,Telenor Connexion,SE,Sweden,,telenorconnexion.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+512,TELENOR D.O.O. BEOGRAD,RS,Serbia,Belgrade,9ca9c0c6-aa7c-11ec-a638-89115c56d9b3,Yettel,RS,Serbia,Belgrade,yettel.rs,0.7647,0.12,0.06,0.0,0.9447,Matched,High
+513,TELENOR DANMARK HOLDING A/S,DK,Denmark,Copenhagen,bb9fa300-93e4-11eb-a33a-a3dfba582839,Telenor,DK,Denmark,Aalborg,telenor.dk,0.6667,0.12,0.0,0.06,0.8467,Matched,High
+514,TELENOR DIGITAL AS,NO,Norway,Bærum,0e5f5346-ef74-11ee-a589-df5b398caaa4,Telenor Towers,NO,Norway,Bærum,telenortowers.com,0.7143,0.12,0.06,0.06,0.9543,Matched,High
+515,TELENOR FIBER AS,NO,Norway,Bærum,78faeff0-93e4-11eb-90d2-e3355a7e800b,Telefiber,NO,Norway,Tokke,telefiber.no,1.0,0.12,0.0,0.06,1.0,Matched,High
+516,TELENOR GLOBAL SHARED SERVICES PAKISTAN (PRIVATE) LIMITED,PK,Pakistan,Islamabad,05d82fa0-93e5-11eb-8474-3bbe2d07207d,Environmental Services Pakistan,PK,Pakistan,,espak.com.pk,0.7209,0.12,0.0,0.0,0.8409,Matched,High
+517,TELENOR GO PTE. LTD.,SG,Singapore,Singapore,f8dd5135-0c43-11ee-b94f-ebf23e82ffaf,Telenor Asia,SG,Singapore,Singapore,telenorasia.com,0.7273,0.12,0.06,0.06,0.9673,Matched,High
+518,TELENOR LDI COMMUNICATIONS (PVT.) LIMITED,PK,Pakistan,Islamabad,00d19d70-5e13-11ef-904a-b5358eb47b36,Telenor Franchise Brainz Communication,PK,Pakistan,,,0.6765,0.12,0.0,0.0,0.7965,Matched,Medium
+519,TELENOR GLOBAL SERVICES AS,NO,Norway,Bærum,d4d3de9b-2d28-11ed-abd0-cb4d1b9ef28b,Telenor Linx,NO,Norway,Bærum,telenorlinx.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+520,Telenor Magyarorszag Zrt.,HU,Hungary,Törökbálint,41a62211-019e-11ec-bb98-9fc5b7a8d1a3,GegeStore,HU,Hungary,Debrecen,gegestore.hu,1.0,0.12,0.0,0.0,1.0,Matched,High
+521,TELENOR NORGE AS,NO,Norway,Bærum,f78e0b4a-93e4-11eb-9937-4fab995bf8ff,Telenor Norges,NO,Norway,Bærum,telenor.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+522,TELENOR PAKISTAN,PK,Pakistan,Islamabad,b69c114f-93e4-11eb-b4a6-27899be4e45d,Telenor Pakistan,PK,Pakistan,Islamabad,telenor.com.pk,1.0,0.12,0.06,0.06,1.0,Matched,High
+523,TELENOR PROCUREMENT COMPANY PTE. LTD.,SG,Singapore,Singapore,f8dd5135-0c43-11ee-b94f-ebf23e82ffaf,Telenor Asia,SG,Singapore,Singapore,telenorasia.com,0.5161,0.12,0.06,0.06,0.7561,Matched,Medium
+524,TELENOR REAL ESTATE AS,NO,Norway,Bærum,18792b00-93e5-11eb-8859-29e7c34dee35,Telenor,NO,Norway,Bærum,telenor.com,0.7333,0.12,0.06,0.06,0.9733,Matched,High
+525,Telenor Shared Services AS,NO,Norway,Bærum,d4d3de9b-2d28-11ed-abd0-cb4d1b9ef28b,Telenor Linx,NO,Norway,Bærum,telenorlinx.com,0.7826,0.12,0.06,0.06,1.0,Matched,High
+526,TELENOR SOFTWARE LAB AS,NO,Norway,Bærum,dbe2248f-aba6-11ef-b6d6-0b609ebb973a,Telenor Software Lab AS TSL,NO,Norway,Bærum,minepapir.no,1.0,0.12,0.06,0.0,1.0,Matched,High
+527,TELENOR SVALBARD AS,NO,Norway,,a8f4cc61-0ab0-11ec-b811-6124f8ab6766,GO-S VALBARD,NO,Norway,,go-svalbard.no,0.7143,0.12,0.0,0.06,0.8943,Matched,High
+528,TELETEAMET A/S,DK,Denmark,Odense Kommune,a84b4151-0da2-11ec-9b20-fda7bd57cf2c,Teleteamet A/S.,DK,Denmark,Odense,teleteamet.dk,1.0,0.12,0.0,0.06,1.0,Matched,High
+529,Teliti Teknik Sdn Bhd,MY,Malaysia,Shah Alam,bdf9ef01-b77a-11ed-be56-5737ab22b0ef,TELITI TEKNIK,MY,Malaysia,Sungai Buloh,telititeknik.com.my,0.9545,0.12,0.0,0.06,1.0,Matched,High
+530,Textilia Group A/S,DK,Denmark,Egedal Municipality,283703ab-93e5-11eb-aa66-9b8d95e2171b,Textilia,SE,Sweden,Örebro,textilia.se,1.0,0.0,0.0,0.06,1.0,Matched,High
+531,Thailife Insurance Public Company Limited,TH,Thailand,Bangkok,1f953610-1124-11ec-9999-f78a0b25dddc,Vatcharakon Kalapakdee,TH,Thailand,Don Mueang District,kornklpd.com,0.9804,0.12,0.0,0.0,1.0,Matched,High
+532,SETEC CARD A/S,DK,Denmark,Ballerup,82128359-93e4-11eb-b997-8dd98d09cf25,SE-TEC,TR,Turkey,Yenimahalle,se-tec.net,0.6667,0.0,0.0,0.0,0.6667,Matched,Medium
+533,GEMALTO NORGE AS,NO,Norway,Oslo,88ebf1ce-3a02-11ee-94b5-fd90c5a93d00,Gemalto Norge AS,NO,Norway,Oslo,,1.0,0.12,0.06,0.0,1.0,Matched,High
+534,Thales DIS Sweden AB,SE,Sweden,Stockholm,2cb447a0-1769-11ec-9256-c99cfa2847dc,DIS of Sweden,SE,Sweden,Gothenburg,dis-sweden.org,0.6667,0.12,0.0,0.06,0.8467,Matched,High
+535,TIETOEVRY NORWAY AS,NO,Norway,Bærum,6f4c5255-03a6-11ec-9097-bf5acc5341db,TietoEVRY,NO,Norway,Mo I Rana,evrycard.no,0.72,0.12,0.0,0.0,0.84,Matched,High
+536,TIETOEVRY TECH SERVICES NORWAY AS,NO,Norway,Bærum,11570751-0278-11ec-b86b-d964192c6164,Tietoevry Wearables,NO,Norway,Mo I Rana,evrywear.no,0.5714,0.12,0.0,0.0,0.6914,Matched,Medium
+537,TINEX GROUP AS,NO,Norway,Oslo,e8cae664-93e4-11eb-b89f-536884b3e7dd,TINEX Group,NO,Norway,Oslo,tinexgroup.no,1.0,0.12,0.06,0.06,1.0,Matched,High
+538,Tm Technology Services Sdn. Bhd.,MY,Malaysia,Kuala Lumpur,2fc4267e-93e5-11eb-b4a6-27899be4e45d,TM One,MY,Malaysia,Kuala Lumpur,tmone.com.my,1.0,0.12,0.06,0.0,1.0,Matched,High
+539,Tongyu Communication Inc.,CN,China,Guzhen,2b94d4a1-93e5-11eb-b89f-536884b3e7dd,Tongyu Communication,CN,China,Guandong,tongyucom.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+540,Tp Link International Ltd.,HK,Hong Kong,Kowloon,9b456c4c-6524-11ee-a195-0fabad2ce190,LINK KYC,HK,Hong Kong,Hong Kong Island,linkkyc.com,0.9231,0.12,0.0,0.06,1.0,Matched,High
+541,TPM DATA ApS,DK,Denmark,Smørumnedre,712e21b9-f0b1-11ee-8297-17c39b32c1d5,TPM Data,,,,tpmdata.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+542,"Tradium, Erhvervsskole og - gymnasier, Randers S/I",DK,Denmark,Randers,017806f1-2aa1-11ef-9160-93062718f344,Tradium Mariagervej Randers Kom,DK,Denmark,Randers,,0.5714,0.12,0.06,0.0,0.7514,Matched,Medium
+543,TRANSMODE SYSTEMS AB,SE,Sweden,Stockholm,7422ed1e-5e29-11ef-90a8-8b966e020cd1,TRANSMODE SYSTEMS AB.,SE,Sweden,Stockholm,,1.0,0.12,0.06,0.0,1.0,Matched,High
+544,TREND MICRO (SINGAPORE) PTE. LTD.,SG,Singapore,Singapore,2b45c083-e653-11ee-b531-331d3aa7f3ba,Trend Singapore West Pte Ltd.,SG,Singapore,,,0.7317,0.12,0.0,0.0,0.8517,Matched,High
+545,Trifork A/S,DK,Denmark,Aarhus,0bbb730a-93e5-11eb-be3a-7f925cb94351,Trifork Academy,DK,Denmark,Aarhus,triforkacademy.dk,1.0,0.12,0.06,0.06,1.0,Matched,High
+546,True Move H Universal Communication Co Ltd,TH,Thailand,Bangkok,4c667ccb-13c6-11ec-9836-ef7b0600cc53,True Move H Universal Communication Company Limited,TH,Thailand,Khon Kaen,truemove-h.com,1.0,0.12,0.0,0.06,1.0,Matched,High
+547,TRUSTZONE A/S,DK,Denmark,Copenhagen,8b944a32-93e4-11eb-86dd-ffbd1b53140e,TRUSTZONE,DK,Denmark,Copenhagen,trustzone.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+548,TT DOTCOM SDN. BHD.,MY,Malaysia,Shah Alam,71e8b500-c72b-11ec-983a-3be7dc024fc3,OUM,,,,oum.edu.my.w3snoop.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+549,TT-NETVAERKET P/S,DK,Denmark,Copenhagen,f1ca36c3-93e4-11eb-9937-4fab995bf8ff,TT Network,DK,Denmark,Copenhagen,tt-network.dk,0.9091,0.12,0.06,0.0,1.0,Matched,High
+550,TUTELA TECHNOLOGIES LTD.,CA,Canada,Victoria,b1838057-ce0f-11ed-b2df-d7a15060e09c,Reward,,,,reward-game.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+551,TXO SYSTEMS LTD,GB,United Kingdom,Chepstow,a4e5eb10-93e4-11eb-be3a-7f925cb94351,TXO Systems,GB,United Kingdom,Chepstow,txo.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+552,UIPATH SRL,RO,Romania,Bucharest,25990045-93e5-11eb-9937-4fab995bf8ff,UiPath,CN,China,Pudong,uipath.com.cn,1.0,0.0,0.0,0.06,1.0,Matched,High
+553,Unit Trust Of Pakistan,PK,Pakistan,Saddar Town,0077b0d7-93e5-11eb-8474-3bbe2d07207d,Ministry of Commerce,PK,Pakistan,Islamabad,commerce.gov.pk,0.6275,0.12,0.0,0.0,0.7475,Matched,Medium
+554,"UNITED INFORMATION HIGHWAY CO., LTD.",TH,Thailand,Chatuchak District,2950b10d-93e5-11eb-919a-b3f9a5ad205c,UIH,TH,Thailand,Chatuchak,uih.co.th,1.0,0.12,0.0,0.0,1.0,Matched,High
+555,Ur Consult ApS,DK,Denmark,Kongens Lyngby,1925c702-02d1-11ed-b24a-09cde5c89edf,Urconsult,SE,Sweden,,urconsult.se,0.9474,0.0,0.0,0.06,1.0,Matched,High
+556,UTEL AS,NO,Norway,Grimstad,051fcc60-01d3-11ec-9b28-2fca93d15bb6,Utel,RU,Russia,Городской Округ Улан-Удэ,utelksp.ru,1.0,0.0,0.0,0.06,1.0,Matched,High
+557,VANTIVA TECHNOLOGIES,FR,France,Paris,0330dd63-93e5-11eb-a746-fdabd18be9c6,Vantiva,FR,France,Issy-les-Moulineaux,vantiva.com,0.5806,0.12,0.0,0.06,0.7606,Matched,Medium
+558,Vertiv (Malaysia) Sdn. Bhd.,MY,Malaysia,Petaling Jaya,83bcff00-93e4-11eb-b89f-536884b3e7dd,Vertiv,US,United States,Westerville,vertiv.com,0.4737,0.0,0.0,0.06,0.5337,Unmatched,Low
+559,"VERTIV (THAILAND) CO., LTD.",TH,Thailand,Chatuchak,83bcff00-93e4-11eb-b89f-536884b3e7dd,Vertiv,US,United States,Westerville,vertiv.com,0.6667,0.0,0.0,0.06,0.7267,Matched,Medium
+560,Vertiv Energy Private Limited,IN,India,Thane,3dab2b4c-b0d3-11ef-95f9-0de7499436cf,Vertiv Energy Private Limited,IN,India,Pune,,1.0,0.12,0.0,0.0,1.0,Matched,High
+561,VERTIV (SINGAPORE) PTE. LTD.,SG,Singapore,Singapore,6eb19357-93e4-11eb-91fb-73d498260b10,Vertiv,US,United States,Princeton,vertivsl.com,0.5833,0.0,0.0,0.06,0.6433,Matched,Medium
+562,Viaplay Group AB (publ),SE,Sweden,Stockholm,a8089090-d8d5-11ec-a2a7-a103c2828e6a,Viaplay Group,SE,Sweden,Stockholm,viaplaygroup.com,0.8387,0.12,0.06,0.06,1.0,Matched,High
+563,VIRTUAL WORLD (PVT.) LIMITED,PK,Pakistan,,41e1cae2-1182-11ec-ab7f-1d16de437ce8,Tape World,PK,Pakistan,Karachi,tapeworld.com.pk,0.7742,0.12,0.0,0.06,0.9542,Matched,High
+564,MV-NORDIC A/S,DK,Denmark,Odense Kommune,387071d4-9f86-11ec-bb62-ef8222f30268,Mv-nordic Danmark,DK,Denmark,Odense,,0.7333,0.12,0.0,0.0,0.8533,Matched,High
+565,VOXOGO ApS,DK,Denmark,Copenhagen,ed5cca83-93e4-11eb-8859-29e7c34dee35,Voxogo Aps. Store Kongensgade,DK,Denmark,Copenhagen,voxogo.com,1.0,0.12,0.06,0.06,1.0,Matched,High
+566,WATCHDATA TECHNOLOGIES PTE LTD,SG,Singapore,Singapore,fea744d1-d00d-11ec-a47a-0729ecf6f729,WATCHDATA TECHNOLOGIES,,,,nohken-jp.com,1.0,0.0,0.0,0.0,1.0,Matched,High
+567,WATEEN SOLUTIONS (PVT.) LIMITED,PK,Pakistan,Lahore,01a825b8-6cda-11ec-9b86-b57766cd3ae5,Multi-Task Solution,PK,Pakistan,Lahore,multitasksols.com,0.6818,0.12,0.06,0.0,0.8618,Matched,High
+568,Waystream AB,SE,Sweden,Stockholms Kommun,37a50bf4-1408-11ec-9b75-99da630486be,Waystream Signs,,,,waystreamsigns.com,1.0,0.0,0.0,0.06,1.0,Matched,High
+569,WIDEROE AS,NO,Norway,Bodø,85da39b1-93e4-11eb-8474-3bbe2d07207d,Widerøes Flyveselskap,NO,Norway,Bodø,wideroe.no,0.8571,0.12,0.06,0.06,1.0,Matched,High
+570,Wilke Markedsanalyse A/S,DK,Denmark,Odense Kommune,01eb8c25-93e5-11eb-b4a6-27899be4e45d,Wilke A S Aarhus,DK,Denmark,Odense,wilke.dk,0.5455,0.12,0.0,0.06,0.7255,Matched,Medium
+571,WIPRO LIMITED,IN,India,Doddakannelli,4e1ff27b-1afc-11ec-ba40-29b1c5bdeb83,Wipro Limited,IN,India,Mysuru,,1.0,0.12,0.0,0.0,1.0,Matched,High
+572,WIPRO LIMITED (SINGAPORE BRANCH),SG,Singapore,Singapore,f5b10fd3-0321-11ee-b9c7-d945c48165b4,Wipro Limited Singapore Branch,SG,Singapore,Singapore,,1.0,0.12,0.06,0.0,1.0,Matched,High
+573,Wire & Wireless Co Ltd,TH,Thailand,Huai,727be343-ba6f-11eb-a6d9-7794e56e1994,Wire & Wireless,TH,Thailand,Suan Luang,ww.co.th,1.0,0.12,0.0,0.0,1.0,Matched,High
+574,WOODLANDS TRANSPORT SOLUTIONS PTE. LTD.,SG,Singapore,Singapore,3a3d6cb0-93e5-11eb-8ad6-7326edce8d21,Woodlands Transport,SG,Singapore,Singapore,woodlandstransport.com.sg,0.7917,0.12,0.06,0.06,1.0,Matched,High
+575,WORKDAY LIMITED,IE,Ireland,Dublin,2dbfa999-1189-11ec-a0a7-51650acd388a,Workday UK Limited,IE,Ireland,Dublin 7,shungeer.com,1.0,0.12,0.0,0.0,1.0,Matched,High
+576,WTW REAL ESTATE SDN. BHD.,MY,Malaysia,Kuala Lumpur,b80b9753-17de-11ee-b9eb-93f77cdb42f2,WTW Real Estate Sdn. Bhd.,MY,Malaysia,Johor Bahru,,1.0,0.12,0.0,0.0,1.0,Matched,High
+577,XIT SOFTWARE ApS,DK,Denmark,Gentofte Municipality,ae1ecc30-0c00-11ec-882c-e7dd96ffa691,xIT Software,DK,Denmark,Gentofte Municipality,xit-software.dk,1.0,0.12,0.06,0.06,1.0,Matched,High
+578,Yangtze Optical Fibre And Cable Joint Stock Ltd.,CN,China,Wuhan,f33282ae-bb0f-11ec-985d-0b3ce34e3feb,Yangtze Optical Fibre and Cable Joint Stock Limited Company YOFC,CN,China,Wuhan,,0.9451,0.12,0.06,0.0,1.0,Matched,High
+579,YINDA TECHNOLOGY (THAILAND) COMPANY LIMITED,TH,Thailand,,e26d008f-4dae-11ee-820a-3797d6fca93c,Yinda Infocomm,TH,Thailand,Huai Khwang,yinda.co.th,1.0,0.12,0.0,0.06,1.0,Matched,High
+580,ZALARIS HR SERVICES DANMARK A/S,DK,Denmark,Høje-Taastrup Municipality,1965cb44-f87f-11ed-ab94-9d382b3b5926,Zalaris HR Services Danmark A/S.,DK,Denmark,Taastrup,zalaris.dk,1.0,0.12,0.0,0.06,1.0,Matched,High
+581,Zalaris HR Services Finland Oy,FI,Finland,,28b4ac6a-b989-11ec-9415-2f89cc4d8f8b,Zalaris,SE,Sweden,Solna,,0.8214,0.0,0.0,0.0,0.8214,Matched,High
+582,ZALARIS HR SERVICES NORWAY AS,NO,Norway,Lødingen,28b4ac6a-b989-11ec-9415-2f89cc4d8f8b,Zalaris,SE,Sweden,Solna,,0.902,0.0,0.0,0.0,0.902,Matched,High
+583,Zalaris HR Services Sverige AB,SE,Sweden,Solna,28b4ac6a-b989-11ec-9415-2f89cc4d8f8b,Zalaris,SE,Sweden,Solna,,0.8846,0.12,0.06,0.0,1.0,Matched,High
+584,ZENDATA ApS,DK,Denmark,Ølstykke,225276ee-bc0b-11ef-89d8-f51d8b173191,ZenData,HU,Hungary,,zendata.hu,1.0,0.0,0.0,0.06,1.0,Matched,High
+585,ZHONGXING TELECOM PAKISTAN (PRIVATE) LIMITED,PK,Pakistan,,47febe11-febb-11ed-8087-5f700cefa330,ZTE Zhongxing Telecom Pakistan Pvt Ltd.,PK,Pakistan,Multan,,0.8824,0.12,0.0,0.0,1.0,Matched,High
+586,ZIFF DAVIS IRELAND LIMITED,IE,Ireland,Dublin 2,a2b8aad1-93e4-11eb-b89f-536884b3e7dd,Ziff Davis,US,United States,New York,ziffdavis.com,0.7143,0.0,0.0,0.06,0.7743,Matched,Medium
+587,Zte (Malaysia) Corporation Sdn. Bhd.,MY,Malaysia,Kuala Lumpur,9d0ddc95-93e4-11eb-8e19-198fb02d6f96,ZTE,MY,Malaysia,Petaling Jaya,ztedevices.com.my,1.0,0.12,0.0,0.06,1.0,Matched,High
+588,Zte (Thailand) Co Ltd,TH,Thailand,Sathon District,3a1f7b24-683a-11ee-92e5-016d0f508b74,ZTE Thailand,TH,Thailand,Sathon,,1.0,0.12,0.0,0.0,1.0,Matched,High
+589,Zte Corporation,CN,China,Shenzhen,a68dcec0-93e4-11eb-9937-4fab995bf8ff,ZTE,CN,China,Shenzhen,zte.com.cn,1.0,0.12,0.06,0.06,1.0,Matched,High
+590,Z.T.E. CORPORATION BANGLADESH LTD.,BD,Bangladesh,Dhaka,3a852200-1b06-11ec-ae98-5d8c88c64981,ZTE Corporation Bangladesh Limited,BD,Bangladesh,Dhaka,,0.9333,0.12,0.06,0.0,1.0,Matched,High
+591,ZTE NORWAY AS,NO,Norway,Bærum,05b20a12-93e5-11eb-9937-4fab995bf8ff,Bwell Norge,NO,Norway,Bærum,bwell.no,0.7273,0.12,0.06,0.0,0.9073,Matched,High

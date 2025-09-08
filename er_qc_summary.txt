@@ -1,0 +1,18 @@
+# Rezoluția entităților & Rezumat QC
+- Inputuri (unice): 592
+- Potriviri găsite: 584
+- Fără potrivire: 8
+
+## Distribuția nivelului de încredere
+- High: 530
+- Medium: 54
+- Low: 8
+
+## Câmpuri lipsă în rezultatele potrivite
+- main_country_code: 4.5% missing
+- main_country: 4.5% missing
+- company_name: 0.0% missing
+- website_domain: 20.0% missing
+
+## Duplicate (același veridion_id pentru >1 inputuri)
+- Număr de cazuri: 16
